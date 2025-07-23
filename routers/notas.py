@@ -31,38 +31,3 @@ def eliminar_nota(nota_id: int, db: Session = Depends(get_db)):
 
 
 
-# @router.get("/", response_model=List[schemas.Nota])
-# def obtener_notas(db: Session = Depends(get_db)):
-#     return db.query(models.Nota).all()
-#
-# # Obtener notas por sesión
-# @router.get("/sesion/{sesion_id}", response_model=List[schemas.Nota])
-# def obtener_notas_por_sesion(sesion_id: int, db: Session = Depends(get_db)):
-#     notas = db.query(models.Nota).filter(models.Nota.id_sesion == sesion_id).all()
-#     if not notas:
-#         raise HTTPException(status_code=404, detail="No se encontraron notas para esta sesión")
-#     return notas
-#
-# # Crear una nueva nota
-# @router.post("/", response_model=schemas.Nota)
-# def crear_nota(nota: schemas.NotaCreate, db: Session = Depends(get_db)):
-#     # Verificar que la sesión existe
-#     sesion = db.query(models.Sesion).filter(models.Sesion.id == nota.id_sesion).first()
-#     if not sesion:
-#         raise HTTPException(status_code=404, detail="Sesión no encontrada")
-#
-#     nueva_nota = models.Nota(**nota.dict())
-#     db.add(nueva_nota)
-#     db.commit()
-#     db.refresh(nueva_nota)
-#     return nueva_nota
-#
-# # Eliminar una nota por ID
-# @router.delete("/{nota_id}", status_code=204)
-# def eliminar_nota(nota_id: int, db: Session = Depends(get_db)):
-#     nota = db.query(models.Nota).filter(models.Nota.id == nota_id).first()
-#     if not nota:
-#         raise HTTPException(status_code=404, detail="Nota no encontrada")
-#     db.delete(nota)
-#     db.commit()
-#     return

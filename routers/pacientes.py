@@ -40,34 +40,3 @@ def editar(paciente_id: int, paciente_actualizado: PacienteUpdate, db: Session =
 @router.delete("/{paciente_id}", response_model=Paciente)
 def eliminar_paciente(paciente_id: int, db: Session = Depends(get_db)):
     return crud_paciente.eliminar_paciente(db, paciente_id)
-# # editar paciente
-#
-# @router.put("/{paciente_id}", response_model=schemas.Paciente)
-# def actualizar_paciente(
-#         paciente_id: int,
-#         paciente_actualizado: schemas.PacienteCreate,
-#         db: Session = Depends(get_db)
-# ):
-#     # Buscar el paciente existente
-#     paciente_db = db.query(models.Paciente).filter(models.Paciente.id == paciente_id).first()
-#     if not paciente_db:
-#         raise HTTPException(status_code=404, detail="Paciente no encontrado")
-#
-#     # Actualizar cada campo
-#     for field, value in paciente_actualizado.dict().items():
-#         setattr(paciente_db, field, value)
-#
-#     db.commit()
-#     db.refresh(paciente_db)
-#     return paciente_db
-#
-# #eliminar paciente
-# @router.delete("/{paciente_id}", response_model=schemas.Paciente)
-# def eliminar_paciente(paciente_id: int, db: Session = Depends(get_db)):
-#     paciente = db.query(models.Paciente).filter(models.Paciente.id == paciente_id).first()
-#     if not paciente:
-#         raise HTTPException(status_code=404, detail="Paciente no encontrado")
-#
-#     db.delete(paciente)
-#     db.commit()
-#     return paciente
