@@ -8,3 +8,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 vosk-model-es-0.42
+
+pruebas
+
+crearHashFernet.py
+limpiarBD.py
+
+actualizarBD.py
