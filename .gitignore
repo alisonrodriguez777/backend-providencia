@@ -1,0 +1,10 @@
+.venv/
+venv/
+.idea/
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+vosk-model-es-0.42
