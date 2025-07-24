@@ -1,9 +1,12 @@
+from typing import Optional
+
 from pydantic import BaseModel
 
 
 class UsuarioBase(BaseModel):
     nombre: str
     username: str
+    rol: Optional[str] = "usuario"
 
 class UsuarioCreate(UsuarioBase):
     password: str

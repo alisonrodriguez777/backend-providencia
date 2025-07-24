@@ -69,9 +69,14 @@ def verificar_codigo(datos: CodigoRequest, db: Session):
     if not usuario:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Usuario no encontrado")
 
-    codigo_real = usuario.get_codigo()  # Aquí desencripta el código
+    codigo_real = usuario.get_codigo()
     if datos.codigo != codigo_real:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Código PIN incorrecto")
 
-    return {"mensaje": "Inicio de sesión exitoso"}
+    return {
+        "mensaje": "Inicio de sesión exitoso",
+        "username": usuario.username,
+        "rol": usuario.rol,
+        "id": usuario.id
+    }
 
