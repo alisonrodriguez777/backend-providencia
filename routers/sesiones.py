@@ -1,6 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException
+from pydantic import BaseModel
 from sqlalchemy.orm import Session, joinedload
 from typing import List
+
 
 from database.database import SessionLocal, get_db
 from models import models
@@ -36,5 +38,4 @@ def actualizar_sesion(
 @router.delete("/{sesion_id}", response_model=Sesion)
 def eliminar_sesion(sesion_id: int, db: Session = Depends(get_db)):
     return crud_sesion.eliminar_sesion(sesion_id, db)
-
 

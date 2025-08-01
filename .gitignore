@@ -15,3 +15,5 @@ crearHashFernet.py
 limpiarBD.py
 
 ActualizarBD.py
+
+IA/models/LFM2-1.2B-Q6_K.gguf

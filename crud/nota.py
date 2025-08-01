@@ -15,7 +15,7 @@ def obtener_notas_por_sesion(db: Session, sesion_id: int):
     return notas
 
 def crear_nota(db: Session, nota_data: NotaCreate):
-    sesion = db.query(Nota).filter(Nota.id_sesion == Sesion.id).first()
+    sesion = db.query(Sesion).filter(Sesion.id == nota_data.id_sesion).first()
     if not sesion:
         raise HTTPException(status_code=404, detail="no se encontro la sesion")
     nueva_nota = Nota(**nota_data.model_dump())

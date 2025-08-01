@@ -16,6 +16,7 @@ class Sesion(SesionBase):
     id: int
     notas: List[Nota] = []
     paciente: Optional[Paciente]
+    diagnostico: Optional[str] = None
 
     class Config:
         from_attributes = True
