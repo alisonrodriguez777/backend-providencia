@@ -55,8 +55,10 @@ def eliminar_sesion(sesion_id: int, db: Session ):
 
 def crear_sesion(sesion: SesionCreate, db: Session):
     MINIMO_PALABRAS = 20
+
     def contar_palabras(texto: str) -> int:
         return len(texto.strip().split())
+
     paciente = db.query(Paciente).filter(Paciente.id == sesion.id_paciente).first()
     if not paciente:
         raise HTTPException(status_code=404, detail="Paciente no encontrado")
@@ -67,10 +69,20 @@ def crear_sesion(sesion: SesionCreate, db: Session):
             status_code=400,
             detail=f"El detalle debe contener al menos {MINIMO_PALABRAS} palabras para generar un diagnóstico válido."
         )
+
     try:
         diagnostico = generar_diagnostico(detalle_limpio)
+
+        # Validar si el modelo respondió que la sesión no es válida
+        if "Sesión inválida" in diagnostico or "No se ha detectado una sesión terapéutica válida" in diagnostico:
+            raise HTTPException(
+                status_code=400,
+                detail="El texto proporcionado no parece ser una sesión terapéutica válida. No se generó diagnóstico."
+            )
+
     except RuntimeError as e:
         raise HTTPException(status_code=500, detail=f"Error al generar diagnóstico: {str(e)}")
+
     nueva_sesion = Sesion(
         id_paciente=sesion.id_paciente,
         fecha=sesion.fecha,
