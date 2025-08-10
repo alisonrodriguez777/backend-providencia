@@ -1,0 +1,429 @@
+texto_transcripcion,etiqueta,texto_limpio
+"No quiero salir de la cama, todo me parece inútil.",depresion,querer salir cama inútil
+Últimamente he perdido el interés en todo lo que solía disfrutar.,depresion,últimamente perder interés soler disfrutar
+"Me siento vacío y cansado todo el tiempo, incluso después de dormir.",depresion,sentir vacío cansado tiempo dormir
+No tengo energía ni para comer o hablar con mi familia.,depresion,energía comer hablar familia
+"He pensado en desaparecer, pero no tengo el valor de hacer nada.",depresion,pensar desaparecer valor
+"Desde que murió mi madre, no puedo levantar cabeza.",depresion,morir madre levantar cabeza
+"Me cuesta mucho concentrarme, y nada me emociona.",depresion,costar concentrar yo emocionar
+"Siento una tristeza constante, sin razón aparente.",depresion,sentir tristeza constante razón aparente
+"Nada tiene sentido, ni el trabajo ni mis relaciones.",depresion,sentido trabajo relación
+"Duermo mucho pero nunca descanso, sigo agotado.",depresion,dormir descanso seguir agotado
+"Ya no me importa si como o no, he perdido el apetito completamente.",depresion,importar perder apetito completamente
+Lloro sin razón y me siento desesperanzado sobre el futuro.,depresion,llorar razón sentir desesperanzado futuro
+No puedo disfrutar de las cosas que antes me hacían feliz como jugar.,depresion,disfrutar cosa hacer feliz jugar
+Me siento como si estuviera en un hoyo profundo del que no puedo salir.,depresion,sentir estar hoyo profundo salir
+Prefiero estar solo porque siento que soy una carga para todos.,depresion,preferir sentir carga
+"Todo me parece gris y sin color, como si nada tuviera vida.",depresion,gris color tener vida
+"No tengo ganas de hacer nada, ni siquiera ver televisión.",depresion,gana siquiera televisión
+Siento un peso enorme en el pecho que no me deja respirar bien.,depresion,sentir peso enorme pecho dejar respirar
+He dejado de cuidar mi higiene personal porque no me importa.,depresion,dejar cuidar higiene personal importar
+Pienso que sería mejor si no hubiera nacido.,depresion,pensar haber nacer
+Me levanto cansado aunque haya dormido muchas horas.,depresion,levantar cansado dormir hora
+Ya no hablo con mis amigos porque no tengo energía.,depresion,hablar amigo energía
+"Siento que estoy viviendo en cámara lenta, todo me cuesta mucho.",depresion,sentir vivir cámara lento costar
+"No puedo concentrarme en mis tareas escolares, se me olvida todo.",depresion,concentrar yo tarea escolar olvidar
+Tengo pesadillas constantes y me despierto asustado.,depresion,pesadilla constante despertar asustado
+"Siento que no sirvo para nada, siempre fracaso.",baja_autoestima,sentir servir fracaso
+No me considero una persona valiosa.,baja_autoestima,considerar persona valioso
+Creo que todos me ven como una molestia.,baja_autoestima,ver molestia
+No merezco que nadie me quiera o me respete.,baja_autoestima,merecer querer respetar
+"Siempre cometo errores, soy torpe e inútil.",baja_autoestima,cometer error torpe inútil
+"Me cuesta aceptar cumplidos, no creo que sean sinceros.",baja_autoestima,costar aceptar cumplido sincero
+Evito hablar con otros porque pienso que soy inferior.,baja_autoestima,evitar hablar pensar inferior
+No tengo confianza en mis habilidades.,baja_autoestima,confianza habilidad
+Siento que no encajo en ningún lugar.,baja_autoestima,sentir encajar lugar
+Pienso que mi opinión nunca es importante.,baja_autoestima,pensar opinión importante
+Siempre me comparo con otros y salgo perdiendo.,baja_autoestima,comparar salir perder
+Creo que soy feo y que nadie querría ser mi amigo.,baja_autoestima,feo querer amigo
+"Cuando algo sale mal, siempre es mi culpa.",baja_autoestima,salir culpa
+No me atrevo a participar en clase porque seguro digo algo tonto.,baja_autoestima,atrevir participar clase seguro decir tonto
+Pienso que mis padres estarían mejor sin mí.,baja_autoestima,pensar padre estar
+Evito los espejos porque no me gusta lo que veo.,baja_autoestima,evitar espejo gustar ver
+Creo que todo lo que hago está mal.,baja_autoestima,
+No merezco tener cosas buenas en mi vida.,baja_autoestima,merecer cosa vida
+Siento que soy una decepción para mi familia.,baja_autoestima,sentir decepción familia
+Prefiero quedarme callado porque mis ideas no valen nada.,baja_autoestima,preferir quedar yo callado idea valer
+No soy lo suficientemente inteligente como los demás.,baja_autoestima,suficientemente inteligente
+Siempre elijo quedarme atrás porque no soy bueno en nada.,baja_autoestima,elegir quedar yo atrás
+Creo que la gente habla mal de mí cuando no estoy.,baja_autoestima,gente
+No me atrevo a intentar cosas nuevas porque seguro fallo.,baja_autoestima,atrevir intentar cosa seguro fallo
+Siento que ocupo demasiado espacio y molesto a todos.,baja_autoestima,sentir ocupar espacio molesto
+Golpeé la pared porque estaba furioso.,mala_conducta,golpeé pared furioso
+Grité a mi madre y luego rompí cosas en mi cuarto.,mala_conducta,grité madre romper cosa cuarto
+Empujé a un compañero porque se burló de mí.,mala_conducta,empujé compañero burlar
+Me sacaron del colegio por pelearme otra vez.,mala_conducta,sacar colegio pelear yo
+"No puedo controlar mi ira, y a veces lanzo cosas.",mala_conducta,controlar ira lanzar cosa
+Dañé los útiles escolares de otro niño por venganza.,mala_conducta,dañé útil escolar niño venganza
+No sigo las reglas porque me molestan los adultos.,mala_conducta,seguir regla molestar adulto
+Reacciono con violencia cuando me critican.,mala_conducta,reacciono violencia criticar
+Me insultaron y respondí golpeando la mesa.,mala_conducta,insultar responder golpear mesa
+He sido suspendido por conducta agresiva varias veces.,mala_conducta,suspender conducta agresivo
+Rayé las paredes del baño del colegio con malas palabras.,mala_conducta,rayé pared baño colegio mala palabra
+Escondí las cosas de mi hermana porque me molestó.,mala_conducta,esconder cosa hermana molestar
+Mentí a mis padres sobre haber hecho la tarea.,mala_conducta,mentir padre tarea
+Robé dinero del monedero de mi mamá para comprar dulces.,mala_conducta,robar dinero monedero mamá comprar dulce
+Amenacé a un niño más pequeño porque quería su almuerzo.,mala_conducta,amenacar niño pequeño querer almuerzo
+Falté a clases sin permiso para ir a jugar videojuegos.,mala_conducta,falté clase permiso jugar videojuego
+Rompí el teléfono de mi papá porque me regañó.,mala_conducta,rompí teléfono papá regañar
+Empujé a mi abuela cuando me dijo que no podía salir.,mala_conducta,empujé abuela poder salir
+Tiré mi mochila al suelo y pisé mis cuadernos.,mala_conducta,tirar mochila suelo pisar cuaderno
+Insulté a la maestra cuando me llamó la atención.,mala_conducta,insultar maestra llamar atención
+Escupí a un compañero que no me prestó su juguete.,mala_conducta,escupí compañero prestar juguete
+Rompi la ventana de mi cuarto con una pelota a propósito.,mala_conducta,rompi ventana cuarto pelota propósito
+No hice caso cuando me dijeron que me calmara.,mala_conducta,hacer caso calmar
+Tiré comida al suelo porque no me gustó.,mala_conducta,tirar comida suelo gustar
+Arranqué las páginas de mi libro de texto por rabia.,mala_conducta,arrancar página libro texto rabia
+"Me siento muy triste y creo que no valgo nada, todo es mi culpa.","depresion,baja_autoestima",sentir triste valgo culpa
+No tengo energía para nada y además pienso que soy un fracaso.,"depresion,baja_autoestima",energía pensar fracaso
+Estoy siempre cansado y creo que soy una carga para mi familia.,"depresion,baja_autoestima",cansado carga familia
+Ya no disfruto nada y siento que no sirvo para nada.,"depresion,baja_autoestima",disfrutar sentir servir
+Lloro mucho y pienso que nadie me querría si me conociera realmente.,"depresion,baja_autoestima",llorar pensar querer conocer realmente
+Me siento vacío por dentro y creo que soy inferior a todos.,"depresion,baja_autoestima",sentir vacío inferior
+No tengo ganas de levantarme porque soy inútil de todas formas.,"depresion,baja_autoestima",gana levantar yo inútil forma
+Todo me parece sin sentido y encima soy torpe para todo.,"depresion,baja_autoestima",sentido torpe
+Duermo mucho pero sueño que soy un fracaso y todos me odian.,"depresion,baja_autoestima",dormir sueño fracaso odiar
+Perdí interés en todo y además no soy bueno en nada.,"depresion,baja_autoestima",perder interés
+Estoy muy triste y por eso golpeo cosas cuando me molesto.,"depresion,mala_conducta",triste golpear cosa molesto
+No tengo energía pero cuando algo me frustra exploto en rabia.,"depresion,mala_conducta",energía frustrar exploto rabia
+Me siento desesperanzado y por eso no me importa romper reglas.,"depresion,mala_conducta",sentir desesperanzado importar romper regla
+Lloro mucho y después grito a todo el mundo.,"depresion,mala_conducta",llorar grito mundo
+Ya nada me importa así que hago lo que se me ocurre sin pensar.,"depresion,mala_conducta",importar ocurrir pensar
+Me siento vacío y lleno de ira al mismo tiempo.,"depresion,mala_conducta",sentir vacío lleno ira tiempo
+No duermo bien y por eso estoy irritable y agresivo todo el día.,"depresion,mala_conducta",dormir irritable agresivo
+Perdí el interés en todo y ahora solo siento rabia.,"depresion,mala_conducta",perder interés sentir rabia
+Estoy triste y cansado pero exploto por cualquier cosa.,"depresion,mala_conducta",triste cansado exploto cosa
+No tengo esperanza y por eso destruyo mis cosas.,"depresion,mala_conducta",esperanza destruir cosa
+Creo que soy inútil y por eso me desquito golpeando.,"baja_autoestima,mala_conducta",inútil desquitir golpear
+No me considero valioso y cuando alguien me critica me pongo agresivo.,"baja_autoestima,mala_conducta",considerar valioso alguien criticar poner agresivo
+Pienso que todos me ven mal así que prefiero atacar primero.,"baja_autoestima,mala_conducta",pensar ver preferir atacar
+Me siento inferior y por eso necesito demostrar que soy fuerte.,"baja_autoestima,mala_conducta",sentir inferior necesitar demostrar fuerte
+Creo que no sirvo para nada y eso me da mucha rabia.,"baja_autoestima,mala_conducta",servir rabia
+No confío en mí mismo y por eso reacciono mal cuando me señalan errores.,"baja_autoestima,mala_conducta",confiar reacciono señalar error
+Siento que no encajo y por eso me comporto mal para llamar la atención.,"baja_autoestima,mala_conducta",sentir encajar comportar llamar atención
+Creo que soy un fracaso y eso me hace enojar con todo el mundo.,"baja_autoestima,mala_conducta",fracaso enojar mundo
+No me acepto como soy y por eso busco pelea con otros.,"baja_autoestima,mala_conducta",aceptar buscar pelea
+Pienso que mi opinión no vale y por eso prefiero usar la fuerza.,"baja_autoestima,mala_conducta",pensar opinión valer preferir fuerza
+"Me siento muy triste, creo que no valgo nada y por eso rompo cosas cuando me enojo.","depresion,baja_autoestima,mala_conducta",sentir triste valgo romper cosa enojo
+"No tengo energía, me considero inútil y además me peleo con todos.","depresion,baja_autoestima,mala_conducta",energía considerar inútil pelear
+"Lloro mucho, pienso que soy un fracaso y exploto en rabia sin control.","depresion,baja_autoestima,mala_conducta",llorar pensar fracaso exploto rabia control
+"Ya nada me importa, no me quiero nada y por eso me porto mal.","depresion,baja_autoestima,mala_conducta",importar querer portar
+"Estoy siempre cansado, creo que molesto a todos y reacciono con violencia.","depresion,baja_autoestima,mala_conducta",cansado molesto reacciono violencia
+"Me siento vacío, pienso que no sirvo y por eso busco pelea.","depresion,baja_autoestima,mala_conducta",sentir vacío pensar servir buscar pelea
+"Perdí interés en todo, me veo como basura y destruyo lo que encuentro.","depresion,baja_autoestima,mala_conducta",perder interés ver basura destruir encontrar
+"No duermo bien, me odio a mí mismo y golpeo cuando me frustro.","depresion,baja_autoestima,mala_conducta",dormir odiar golpear frustrar
+"Todo me parece sin sentido, creo que soy inferior y me desquito con otros.","depresion,baja_autoestima,mala_conducta",sentido inferior desquito
+"Tengo pesadillas, pienso que no merezco amor y por eso me comporto agresivamente.","depresion,baja_autoestima,mala_conducta",pesadilla pensar merecer amor comportar agresivamente
+"Desde que cambié de escuela no he podido adaptarme, me siento perdido.",depresion,cambié escuela poder adaptar yo sentir perdido
+Los fines de semana me quedo en cama viendo el techo durante horas.,depresion,fin semana quedar cama ver techo hora
+No logro sentir alegría ni cuando pasan cosas buenas.,depresion,lograr sentir alegría pasar cosa
+He bajado mucho de peso porque no tengo hambre nunca.,depresion,bajar peso hambrir
+Siento como si tuviera una nube negra siguiéndome a todas partes.,depresion,sentir tener nube negro siguiéndome parte
+Ya no me río con los chistes que antes me parecían graciosos.,depresion,río chiste parecer gracioso
+Tengo ganas de llorar todo el tiempo sin saber por qué.,depresion,gana llorar tiempo
+Me cuesta trabajo levantarme para ir al baño.,depresion,costar trabajo levantar yo baño
+Siento que vivo en un mundo diferente al de los demás.,depresion,sentir vivir mundo
+No puedo imaginar un futuro donde sea feliz.,depresion,imaginar futuro feliz
+Cuando alguien me felicita pienso que es por lástima.,baja_autoestima,alguien felicitar pensar lástima
+Evito participar en actividades porque creo que voy a quedar mal.,baja_autoestima,evitar participar actividad quedar
+Pienso que mis padres me querían más cuando era más pequeño.,baja_autoestima,pensar padre querer pequeño
+No me atrevo a expresar mis gustos porque pueden burlarse.,baja_autoestima,atrevir expresar gusto burlar él
+Creo que si la gente me conociera realmente no les gustaría.,baja_autoestima,gente conocer realmente gustar
+Siempre pido disculpas aunque no haya hecho nada malo.,baja_autoestima,pedir disculpa malo
+"Pienso que mis logros son solo suerte, no mérito mío.",baja_autoestima,pensar logro suerte mérito
+Me da pánico hablar en público porque todos van a notar que soy tonto.,baja_autoestima,pánico hablar público notar tonto
+Creo que mis hermanos son mejores que yo en todo.,baja_autoestima,hermano mejor
+No me defiendo cuando me molestan porque creo que me lo merezco.,baja_autoestima,defender molestar merecer
+Rayé el carro del vecino porque su música me molesta.,mala_conducta,rayé carro vecino música molestar
+Le grité groserías a mi abuela cuando me regañó.,mala_conducta,grité grosería abuela regañar
+Tiré mi almuerzo a la basura para que mi mamá se preocupara.,mala_conducta,tirar almuerzo basura mamá preocupar
+Hice trampa en el examen y cuando me cacharon negué todo.,mala_conducta,hacer trampa examen cachar negar
+Empujé a mi primo pequeño porque quería el control del videojuego.,mala_conducta,empujé primo pequeño querer control videojuego
+Rompí el juguete favorito de mi hermana por venganza.,mala_conducta,rompí juguete favorito hermana venganza
+No hice la tarea a propósito para molestar a la maestra.,mala_conducta,hacer tarea propósito molestar maestra
+Aventé piedras a los perros del parque.,mala_conducta,aventar piedra perro parque
+Escribí malas palabras en el pizarrón cuando no había nadie.,mala_conducta,escribir mala palabra pizarrón
+Le quité el dinero del recreo a un niño más pequeño.,mala_conducta,quitar dinero recreo niño pequeño
+"No quiero salir de la cama, todo me parece inútil.",depresion,querer salir cama inútil
+Últimamente he perdido el interés en todo lo que solía disfrutar.,depresion,últimamente perder interés soler disfrutar
+"Me siento vacío y cansado todo el tiempo, incluso después de dormir.",depresion,sentir vacío cansado tiempo dormir
+No tengo energía ni para comer o hablar con mi familia.,depresion,energía comer hablar familia
+"He pensado en desaparecer, pero no tengo el valor de hacer nada.",depresion,pensar desaparecer valor
+"Desde que murió mi madre, no puedo levantar cabeza.",depresion,morir madre levantar cabeza
+"Me cuesta mucho concentrarme, y nada me emociona.",depresion,costar concentrar yo emocionar
+"Siento una tristeza constante, sin razón aparente.",depresion,sentir tristeza constante razón aparente
+"Nada tiene sentido, ni el trabajo ni mis relaciones.",depresion,sentido trabajo relación
+"Duermo mucho pero nunca descanso, sigo agotado.",depresion,dormir descanso seguir agotado
+"Siento que no sirvo para nada, siempre fracaso.",baja_autoestima,sentir servir fracaso
+No me considero una persona valiosa.,baja_autoestima,considerar persona valioso
+Creo que todos me ven como una molestia.,baja_autoestima,ver molestia
+No merezco que nadie me quiera o me respete.,baja_autoestima,merecer querer respetar
+"Siempre cometo errores, soy torpe e inútil.",baja_autoestima,cometer error torpe inútil
+"Me cuesta aceptar cumplidos, no creo que sean sinceros.",baja_autoestima,costar aceptar cumplido sincero
+Evito hablar con otros porque pienso que soy inferior.,baja_autoestima,evitar hablar pensar inferior
+No tengo confianza en mis habilidades.,baja_autoestima,confianza habilidad
+Siento que no encajo en ningún lugar.,baja_autoestima,sentir encajar lugar
+Pienso que mi opinión nunca es importante.,baja_autoestima,pensar opinión importante
+Golpeé la pared porque estaba furioso.,mala_conducta,golpeé pared furioso
+Grité a mi madre y luego rompé cosas en mi cuarto.,mala_conducta,grité madre rompé cosa cuarto
+Empujé a un compañero porque se burló de mí.,mala_conducta,empujé compañero burlar
+Me sacaron del colegio por pelearme otra vez.,mala_conducta,sacar colegio pelear yo
+"No puedo controlar mi ira, y a veces lanzo cosas.",mala_conducta,controlar ira lanzar cosa
+Dañé los útiles escolares de otro niño por venganza.,mala_conducta,dañé útil escolar niño venganza
+No sigo las reglas porque me molestan los adultos.,mala_conducta,seguir regla molestar adulto
+Reacciono con violencia cuando me critican.,mala_conducta,reacciono violencia criticar
+Me insultaron y respondí golpeando la mesa.,mala_conducta,insultar responder golpear mesa
+He sido suspendido por conducta agresiva varias veces.,mala_conducta,suspender conducta agresivo
+Me da mucho miedo hablar en clase porque todos se van a reír de mí si me equivoco,baja_autoestima,miedo hablar clase reír equivocar
+No levanto la mano aunque sepa la respuesta porque pienso que voy a decir algo tonto,baja_autoestima,levantar mano sepa respuesta pensar tonto
+Me escondo en el recreo porque no quiero que noten que estoy solo,baja_autoestima,esconder recreo querer notar
+Me como las uñas cuando estoy nervioso en el colegio hasta que sangran,baja_autoestima,uña nervioso colegio sangrar
+Prefiero no participar para que no se den cuenta de que no soy inteligente,baja_autoestima,preferir participar dar inteligente
+"Me da vergüenza todo lo que hago, hasta respirar fuerte me da pena",baja_autoestima,vergüenza respirar fuerte pena
+No hablo en clase pero en casa sí porque mi familia no me juzga,baja_autoestima,hablar clase casa familia juzgar
+Me sudan las manos cuando tengo que hablar en público,baja_autoestima,sudar mano hablar público
+No hago la tarea porque tengo miedo de que esté mal,baja_autoestima,tarea miedo estar
+Me quedo callado cuando me preguntan algo aunque sepa la respuesta,baja_autoestima,quedar callado preguntar sepa respuesta
+Evito a mis compañeros porque creo que no les caigo bien,baja_autoestima,evitar compañero caer
+No juego con otros porque siempre pierdo y se burlan,baja_autoestima,jugar perder burlar
+Me da pánico leer en voz alta porque me trabé una vez,baja_autoestima,pánico leer voz alto trabé
+Finjo estar enfermo para no ir al colegio cuando hay presentaciones,baja_autoestima,fingir enfermo colegio presentación
+Me siento en el fondo del salón para que no me vean,baja_autoestima,sentir fondo salón ver
+Cuando me elogian pienso que es por lástima,baja_autoestima,elogiar pensar lástima
+No me defiendo cuando me molestan porque creo que me lo merezco,baja_autoestima,defender molestar merecer
+Evito los espejos porque no me gusta como me veo,baja_autoestima,evitar espejo gustar ver
+Siempre pido disculpas aunque no haya hecho nada malo,baja_autoestima,pedir disculpa malo
+Me da terror equivocarme delante de otros,baja_autoestima,terror equivocar yo
+Prefiero quedarme callado porque mis ideas no valen nada,baja_autoestima,preferir quedar yo callado idea valer
+No me atrevo a expresar mis gustos porque pueden burlarse,baja_autoestima,atrevir expresar gusto burlar él
+Creo que si la gente me conociera realmente no les gustaría,baja_autoestima,gente conocer realmente gustar
+Me tiemblan las manos cuando tengo que escribir en el pizarrón,baja_autoestima,temblar mano escribir pizarrón
+No participo en juegos porque tengo miedo de hacer el ridículo,baja_autoestima,participar juego miedo ridículo
+"Ya no me importa si como o no, he perdido el apetito completamente",depresion,importar perder apetito completamente
+Lloro sin razón y me siento desesperanzado sobre el futuro,depresion,llorar razón sentir desesperanzado futuro
+No puedo disfrutar de las cosas que antes me hacían feliz como jugar,depresion,disfrutar cosa hacer feliz jugar
+Me siento como si estuviera en un hoyo profundo del que no puedo salir,depresion,sentir estar hoyo profundo salir
+Prefiero estar solo porque siento que soy una carga para todos,depresion,preferir sentir carga
+"Todo me parece gris y sin color, como si nada tuviera vida",depresion,gris color tener vida
+"No tengo ganas de hacer nada, ni siquiera ver televisión",depresion,gana siquiera televisión
+Siento un peso enorme en el pecho que no me deja respirar bien,depresion,sentir peso enorme pecho dejar respirar
+He dejado de cuidar mi higiene personal porque no me importa,depresion,dejar cuidar higiene personal importar
+Pienso que sería mejor si no hubiera nacido,depresion,pensar haber nacer
+Me levanto cansado aunque haya dormido muchas horas,depresion,levantar cansado dormir hora
+Ya no hablo con mis amigos porque no tengo energía,depresion,hablar amigo energía
+"Siento que estoy viviendo en cámara lenta, todo me cuesta mucho",depresion,sentir vivir cámara lento costar
+"No puedo concentrarme en mis tareas escolares, se me olvida todo",depresion,concentrar yo tarea escolar olvidar
+Tengo pesadillas constantes y me despierto asustado,depresion,pesadilla constante despertar asustado
+Los fines de semana me quedo en cama viendo el techo durante horas,depresion,fin semana quedar cama ver techo hora
+No logro sentir alegría ni cuando pasan cosas buenas,depresion,lograr sentir alegría pasar cosa
+He bajado mucho de peso porque no tengo hambre nunca,depresion,bajar peso hambrir
+Siento como si tuviera una nube negra siguiéndome a todas partes,depresion,sentir tener nube negro siguiéndome parte
+Ya no me río con los chistes que antes me parecían graciosos,depresion,río chiste parecer gracioso
+Tengo ganas de llorar todo el tiempo sin saber por qué,depresion,gana llorar tiempo
+Me cuesta trabajo levantarme para ir al baño,depresion,costar trabajo levantar yo baño
+Siento que vivo en un mundo diferente al de los demás,depresion,sentir vivir mundo
+No puedo imaginar un futuro donde sea feliz,depresion,imaginar futuro feliz
+Rayé el carro del vecino porque su música me molesta,mala_conducta,rayé carro vecino música molestar
+Le grité groserías a mi abuela cuando me regañó,mala_conducta,grité grosería abuela regañar
+Tiré mi almuerzo a la basura para que mi mamá se preocupara,mala_conducta,tirar almuerzo basura mamá preocupar
+Hice trampa en el examen y cuando me cacharon negué todo,mala_conducta,hacer trampa examen cachar negar
+Empujé a mi primo pequeño porque quería el control del videojuego,mala_conducta,empujé primo pequeño querer control videojuego
+Rompí el juguete favorito de mi hermana por venganza,mala_conducta,rompí juguete favorito hermana venganza
+No hice la tarea a propósito para molestar a la maestra,mala_conducta,hacer tarea propósito molestar maestra
+Aventé piedras a los perros del parque,mala_conducta,aventar piedra perro parque
+Escribí malas palabras en el pizarrón cuando no había nadie,mala_conducta,escribir mala palabra pizarrón
+Le quité el dinero del recreo a un niño más pequeño,mala_conducta,quitar dinero recreo niño pequeño
+Rayé las paredes del baño del colegio con malas palabras,mala_conducta,rayé pared baño colegio mala palabra
+Escondí las cosas de mi hermana porque me molestó,mala_conducta,esconder cosa hermana molestar
+Mentí a mis padres sobre haber hecho la tarea,mala_conducta,mentir padre tarea
+Robé dinero del monedero de mi mamá para comprar dulces,mala_conducta,robar dinero monedero mamá comprar dulce
+Amenacé a un niño más pequeño porque quería su almuerzo,mala_conducta,amenacar niño pequeño querer almuerzo
+Falté a clases sin permiso para ir a jugar videojuegos,mala_conducta,falté clase permiso jugar videojuego
+Rompí el teléfono de mi papá porque me regañó,mala_conducta,rompí teléfono papá regañar
+Empujé a mi abuela cuando me dijo que no podía salir,mala_conducta,empujé abuela poder salir
+Tiré mi mochila al suelo y pisé mis cuadernos,mala_conducta,tirar mochila suelo pisar cuaderno
+Insulté a la maestra cuando me llamó la atención,mala_conducta,insultar maestra llamar atención
+Escupí a un compañero que no me prestó su juguete,mala_conducta,escupí compañero prestar juguete
+Rompí la ventana de mi cuarto con una pelota a propósito,mala_conducta,rompí ventana cuarto pelota propósito
+No hice caso cuando me dijeron que me calmara,mala_conducta,hacer caso calmar
+Tiré comida al suelo porque no me gustó,mala_conducta,tirar comida suelo gustar
+Arranqué las páginas de mi libro de texto por rabia,mala_conducta,arrancar página libro texto rabia
+"Me siento muy triste y creo que no valgo nada, todo es mi culpa","depresion,baja_autoestima",sentir triste valgo culpa
+No tengo energía para nada y además pienso que soy un fracaso,"depresion,baja_autoestima",energía pensar fracaso
+Estoy siempre cansado y creo que soy una carga para mi familia,"depresion,baja_autoestima",cansado carga familia
+Ya no disfruto nada y siento que no sirvo para nada,"depresion,baja_autoestima",disfrutar sentir servir
+Lloro mucho y pienso que nadie me querría si me conociera realmente,"depresion,baja_autoestima",llorar pensar querer conocer realmente
+Me siento vacío por dentro y creo que soy inferior a todos,"depresion,baja_autoestima",sentir vacío inferior
+No tengo ganas de levantarme porque soy inútil de todas formas,"depresion,baja_autoestima",gana levantar yo inútil forma
+Todo me parece sin sentido y encima soy torpe para todo,"depresion,baja_autoestima",sentido torpe
+Duermo mucho pero sueño que soy un fracaso y todos me odian,"depresion,baja_autoestima",dormir sueño fracaso odiar
+Perdí interés en todo y además no soy bueno en nada,"depresion,baja_autoestima",perder interés
+"Lloro en silencio porque no quiero molestar, creo que no merezco ayuda","depresion,baja_autoestima",llorar silencio querer molestar merecer ayuda
+Me siento triste todo el tiempo y pienso que soy feo,"depresion,baja_autoestima",sentir triste tiempo pensar feo
+No tengo fuerzas ni para bañarme y creo que huelo mal,"depresion,baja_autoestima",fuerza bañar yo oler
+Estoy siempre triste y me da vergüenza que me vean así,"depresion,baja_autoestima",triste vergüenza ver
+No puedo concentrarme y creo que soy tonto,"depresion,baja_autoestima",concentrar yo tonto
+Estoy muy triste y por eso golpeo cosas cuando me molesto,"depresion,mala_conducta",triste golpear cosa molesto
+No tengo energía pero cuando algo me frustra exploto en rabia,"depresion,mala_conducta",energía frustrar exploto rabia
+Me siento desesperanzado y por eso no me importa romper reglas,"depresion,mala_conducta",sentir desesperanzado importar romper regla
+Lloro mucho y después grito a todo el mundo,"depresion,mala_conducta",llorar grito mundo
+Ya nada me importa así que hago lo que se me ocurre sin pensar,"depresion,mala_conducta",importar ocurrir pensar
+Me siento vacío y lleno de ira al mismo tiempo,"depresion,mala_conducta",sentir vacío lleno ira tiempo
+No duermo bien y por eso estoy irritable y agresivo todo el día,"depresion,mala_conducta",dormir irritable agresivo
+Perdí el interés en todo y ahora solo siento rabia,"depresion,mala_conducta",perder interés sentir rabia
+Estoy triste y cansado pero exploto por cualquier cosa,"depresion,mala_conducta",triste cansado exploto cosa
+No tengo esperanza y por eso destruyo mis cosas,"depresion,mala_conducta",esperanza destruir cosa
+Me siento mal todo el tiempo y rompo cosas para desahogarme,"depresion,mala_conducta",sentir tiempo rompo cosa desahogar yo
+Lloro de frustración y luego golpeo la pared,"depresion,mala_conducta",llorar frustración golpear pared
+Estoy deprimido y enojado con el mundo,"depresion,mala_conducta",deprimido enojado mundo
+No me importa nada así que hago travesuras,"depresion,mala_conducta",importar travesura
+Estoy triste y por eso me porto mal para llamar la atención,"depresion,mala_conducta",triste portar llamar atención
+Creo que soy inútil y por eso me desquito golpeando,"baja_autoestima,mala_conducta",inútil desquitir golpear
+No me considero valioso y cuando alguien me critica me pongo agresivo,"baja_autoestima,mala_conducta",considerar valioso alguien criticar poner agresivo
+Pienso que todos me ven mal así que prefiero atacar primero,"baja_autoestima,mala_conducta",pensar ver preferir atacar
+Me siento inferior y por eso necesito demostrar que soy fuerte,"baja_autoestima,mala_conducta",sentir inferior necesitar demostrar fuerte
+Creo que no sirvo para nada y eso me da mucha rabia,"baja_autoestima,mala_conducta",servir rabia
+No confío en mí mismo y por eso reacciono mal cuando me señalan errores,"baja_autoestima,mala_conducta",confiar reacciono señalar error
+Siento que no encajo y por eso me comporto mal para llamar la atención,"baja_autoestima,mala_conducta",sentir encajar comportar llamar atención
+Creo que soy un fracaso y eso me hace enojar con todo el mundo,"baja_autoestima,mala_conducta",fracaso enojar mundo
+No me acepto como soy y por eso busco pelea con otros,"baja_autoestima,mala_conducta",aceptar buscar pelea
+Pienso que mi opinión no vale y por eso prefiero usar la fuerza,"baja_autoestima,mala_conducta",pensar opinión valer preferir fuerza
+Me siento tonto y por eso empujo a otros cuando se ríen,"baja_autoestima,mala_conducta",sentir tonto empujo reir
+Creo que soy feo y por eso dañé el espejo del baño,"baja_autoestima,mala_conducta",feo dañé espejo baño
+No me considero importante así que rompo cosas para que me noten,"baja_autoestima,mala_conducta",considerar importante romper cosa notar
+Pienso que no le caigo bien a nadie y por eso los molesto,"baja_autoestima,mala_conducta",pensar caer molesto
+Me avergüenzo de mí mismo y exploto cuando alguien me mira,"baja_autoestima,mala_conducta",avergüencer exploto alguien mirar
+"Me siento muy triste, creo que no valgo nada y por eso rompo cosas cuando me enojo","depresion,baja_autoestima,mala_conducta",sentir triste valgo romper cosa enojo
+"No tengo energía, me considero inútil y además me peleo con todos","depresion,baja_autoestima,mala_conducta",energía considerar inútil pelear
+"Lloro mucho, pienso que soy un fracaso y exploto en rabia sin control","depresion,baja_autoestima,mala_conducta",llorar pensar fracaso exploto rabia control
+"Ya nada me importa, no me quiero nada y por eso me porto mal","depresion,baja_autoestima,mala_conducta",importar querer portar
+"Estoy siempre cansado, creo que molesto a todos y reacciono con violencia","depresion,baja_autoestima,mala_conducta",cansado molesto reacciono violencia
+"Me siento vacío, pienso que no sirvo y por eso busco pelea","depresion,baja_autoestima,mala_conducta",sentir vacío pensar servir buscar pelea
+"Perdí interés en todo, me veo como basura y destruyo lo que encuentro","depresion,baja_autoestima,mala_conducta",perder interés ver basura destruir encontrar
+"No duermo bien, me odio a mí mismo y golpeo cuando me frustro","depresion,baja_autoestima,mala_conducta",dormir odiar golpear frustrar
+"Todo me parece sin sentido, creo que soy inferior y me desquito con otros","depresion,baja_autoestima,mala_conducta",sentido inferior desquito
+"Tengo pesadillas, pienso que no merezco amor y por eso me comporto agresivamente","depresion,baja_autoestima,mala_conducta",pesadilla pensar merecer amor comportar agresivamente
+"Estoy deprimido, me siento inútil y rompo cosas para desahogarme","depresion,baja_autoestima,mala_conducta",deprimido sentir inútil rompo cosa desahogar yo
+"Lloro de tristeza y vergüenza, luego golpeo la pared","depresion,baja_autoestima,mala_conducta",llorar tristeza vergüenza golpear pared
+"Me siento mal conmigo mismo, triste y enojado con todos","depresion,baja_autoestima,mala_conducta",sentir triste enojado
+"No valgo nada, estoy deprimido y por eso me porto mal","depresion,baja_autoestima,mala_conducta",valgo deprimido portar
+"Odio mi vida, me odio a mí mismo y odio a los demás","depresion,baja_autoestima,mala_conducta",odio vida odiar odio
+No hablo en clase porque me da vergüenza pero en casa sí hablo,baja_autoestima,hablar clase vergüenza casa hablar
+Me escondo en el recreo para que no me vean comiendo solo,baja_autoestima,esconder recreo ver comer
+Me como las uñas hasta sangrar cuando estoy nervioso,baja_autoestima,uña sangrar nervioso
+Finjo estar enfermo para no ir al colegio cuando hay exámenes,baja_autoestima,fingir enfermo colegio examen
+No entrego las tareas porque tengo miedo de que estén mal,baja_autoestima,entregar tarea miedo estar
+Me quedo callado cuando me hacen bullying porque creo que me lo merezco,baja_autoestima,quedar callado bullying merecer
+Evito jugar con otros porque siempre pierdo y se burlan,baja_autoestima,evitar jugar perder burlar
+Me da pánico hablar en público desde que me trabé leyendo,baja_autoestima,pánico hablar público trabé leer
+Prefiero sentarme solo en el comedor para que no me juzguen,baja_autoestima,preferir sentar yo comedor juzgar
+Pateé la puerta cuando me dijeron que no podía salir,mala_conducta,pateé puerta poder salir
+Tiré todos mis juguetes al suelo porque estaba enojado,mala_conducta,tirar juguete suelo enojado
+Mordí a mi hermano cuando me quitó mi tablet,mala_conducta,morder hermano quitar tablet
+Rayé la mesa del comedor con un clavo por coraje,mala_conducta,rayé mesa comedor clavo coraje
+Aventé mi plato de comida contra la pared,mala_conducta,aventar plato comida pared
+Rompí mis lentes a propósito para que me compraran otros,mala_conducta,romper lent propósito comprar
+Jalé el cabello de mi prima porque no me prestó su muñeca,mala_conducta,jalar cabello prima prestar muñeca
+Escupí la medicina porque sabía feo,mala_conducta,escupí medicina saber feo
+Patee a mi perro porque me orinó mis zapatos,mala_conducta,patee perro orinar zapato
+Rompí la regla de mi compañero porque me caía mal,mala_conducta,rompí regla compañero caer
+Lloro casi todos los días y no sé por qué.,depresion,llorar
+"Nada me emociona, ni siquiera las cosas que antes me gustaban.",depresion,emocionar siquiera cosa gustar
+Siento como si estuviera atrapado en un pozo sin salida.,depresion,sentir estar atrapado pozo salida
+"Me duele el cuerpo pero no estoy enfermo, solo triste.",depresion,doler cuerpo enfermo triste
+Últimamente me cuesta respirar del miedo que siento todo el día.,depresion,últimamente costar respirar miedo sentir
+No tengo fuerzas para salir de la cama por las mañanas.,depresion,fuerza salir cama mañana
+"A veces pienso que si desaparezco, nadie se daría cuenta.",depresion,pensar desaparecer dar
+"No sé cómo explicar lo que siento, pero me duele estar vivo.",depresion,explicar sentir doler vivo
+Siento que cargo un peso que no puedo soltar nunca.,depresion,sentir cargo peso soltar
+"Me da igual si las cosas salen mal, ya no me importa nada.",depresion,cosa salir importar
+Soy torpe para todo lo que intento hacer.,baja_autoestima,torpe intentar
+"Siempre arruino las cosas, no sirvo para nada.",baja_autoestima,arruino cosa servir
+Creo que todos son mejores que yo en todo.,baja_autoestima,mejor
+Me da vergüenza hablar porque seguro digo algo tonto.,baja_autoestima,vergüenza hablar seguro decir tonto
+"No me gusta cómo soy, ojalá fuera diferente.",baja_autoestima,gustar ojalá
+Me comparo con los demás y siempre salgo perdiendo.,baja_autoestima,comparar salir perder
+No me siento capaz de hacer nada bien.,baja_autoestima,sentir capaz
+Evito participar porque sé que lo haré mal.,baja_autoestima,evitar participar hacer
+Siento que no merezco que me traten bien.,baja_autoestima,sentir merecer tratar
+"Cuando me miran, pienso que se burlan de mí.",baja_autoestima,mirar pensar burlar
+Estoy tan molesto conmigo que tiré mis cosas al suelo y grité.,"depresion,mala_conducta",molesto tirar cosa suelo grité
+"No quiero ver a nadie, y por eso empujé a todos en el recreo.","depresion,mala_conducta",querer empujé recreo
+Me sentía tan mal que rompí el cuaderno sin razón.,"depresion,mala_conducta",sentir rompí cuaderno razón
+Insulté a mi mejor amigo porque no supe cómo pedir ayuda.,"depresion,mala_conducta",insultar amigo saber pedir ayuda
+Rompí el control del televisor porque sentía una rabia que no entiendo.,"depresion,mala_conducta",rompí control televisor sentir rabia entender
+A veces golpeo la pared porque me siento inútil.,"depresion,mala_conducta",golpear pared sentir inútil
+Estaba tan triste que tiré la comida al piso sin razón.,"depresion,mala_conducta",triste tirar comida piso razón
+No hablé con nadie y terminé gritando cuando me hablaron.,"depresion,mala_conducta",hablar terminar gritar hablar
+Estuve todo el día apagado y al final lancé mi mochila por rabia.,"depresion,mala_conducta",estar apagado lanzar mochila rabia
+Empujé a un compañero porque no sabía cómo decir que necesitaba estar solo.,"depresion,mala_conducta",empujé compañero saber necesitar
+Me siento tan inútil que rompí mi dibujo en clase.,"baja_autoestima,mala_conducta",sentir inútil romper dibujo clase
+Grité en clase porque pensé que nadie me tomaría en cuenta si no lo hacía.,"baja_autoestima,mala_conducta",grité clase pensar tomar hacer
+"No quería participar porque me siento tonto, así que pateé la silla.","baja_autoestima,mala_conducta",querer participar sentir tonto pateé silla
+Me escondí en el baño y rayé la pared porque odio cómo soy.,"baja_autoestima,mala_conducta",esconder baño rayé pared odio
+"Me dijeron que lo hice bien, pero no lo creí y rompí mi trabajo.","baja_autoestima,mala_conducta",hacer creer romper trabajo
+"Cuando me llaman para exponer, me pongo mal y hago un berrinche.","baja_autoestima,mala_conducta",llamar exponer poner berrinche
+Me burlo de otros porque no quiero que se fijen en mis errores.,"baja_autoestima,mala_conducta",burlo querer fijar error
+Dije algo grosero para que los demás no noten que estoy inseguro.,"baja_autoestima,mala_conducta",decir grosero notar inseguro
+"No me gusta que me miren, así que actúo mal para que me dejen solo.","baja_autoestima,mala_conducta",gustar mirar actúo dejar
+Me escondo y lanzo cosas cuando me siento menos que los demás.,"baja_autoestima,mala_conducta",esconder lanzar cosa sentir
+"Estoy tan vacío que grité, lloré y rompí mis juguetes.","depresion,baja_autoestima,mala_conducta",vacío grité lloré romper juguete
+Me odio tanto que le pegué a mi muñeca y lloré después.,"depresion,baja_autoestima,mala_conducta",odiar pegar muñeca lloré
+Me siento un fracaso y por eso insulté a mi profesor.,"depresion,baja_autoestima,mala_conducta",sentir fracaso insultar profesor
+"Nada tiene sentido, así que rayé las paredes y me encerré.","depresion,baja_autoestima,mala_conducta",sentido rayé pared encerrar
+Me puse tan mal que tiré mi comida y luego lloré solo.,"depresion,baja_autoestima,mala_conducta",poner tirar comida lloré
+"Odio todo de mí, así que rompí mi cuaderno y no hablé con nadie.","depresion,baja_autoestima,mala_conducta",odio romper cuaderno hablar
+"Estoy harto de sentirme inútil, por eso empujé a todos.","depresion,baja_autoestima,mala_conducta",harto sentir yo inútil empujé
+"No soporto lo que siento, así que rompí mi tarea y grité a todos.","depresion,baja_autoestima,mala_conducta",soportar sentir romper tarea grité
+Me cuesta respirar de tristeza y lancé mi mochila por la ventana.,"depresion,baja_autoestima,mala_conducta",costar respirar tristeza lanzar mochila ventana
+"Pensé que era una molestia, así que me encerré y tiré todo al suelo.","depresion,baja_autoestima,mala_conducta",pensar molestia encerrar tirar suelo
+Siento que no sirvo para nada y ya no me dan ganas de levantarme.,"depresion,baja_autoestima",sentir servir gana levantar yo
+"No veo sentido a nada, y sé que soy un estorbo para todos.","depresion,baja_autoestima",ver sentido estorbo
+"Me miro al espejo y me odio. Además, estoy siempre triste.","depresion,baja_autoestima",mirar espejo odiar triste
+"Pienso que todos estarían mejor sin mí, porque no valgo nada.","depresion,baja_autoestima",pensar estar valgo
+"Me cuesta respirar, y encima no soy bueno en nada.","depresion,baja_autoestima",costar respirar
+A veces solo quiero desaparecer porque no aporto nada a nadie.,"depresion,baja_autoestima",querer desaparecer aportar
+Estoy cansado de fingir que estoy bien cuando por dentro me siento basura.,"depresion,baja_autoestima",cansado fingir sentir basura
+"Soy una decepción para todos, no puedo hacer nada bien.","depresion,baja_autoestima",decepción
+"Siento que nadie me entiende, y quizás sea porque no valgo la pena.","depresion,baja_autoestima",sentir entender valgo pena
+"No quiero hacer nada, no puedo hacer nada, y no soy nadie.","depresion,baja_autoestima",querer
+"Cada día me cuesta más fingir que estoy bien, y no me soporto.","depresion,baja_autoestima",costar fingir soportar
+"Cuando hablo siento que solo digo tonterías, mejor sería callarme siempre.","depresion,baja_autoestima",hablar sentir decir tontería callar yo
+"No tengo motivación, todo me parece inútil y yo también lo soy.","depresion,baja_autoestima",motivación inútil
+"Estoy solo, pero es lógico, nadie quiere estar con alguien como yo.","depresion,baja_autoestima",lógico alguien
+No quiero molestar a nadie más con mi existencia.,"depresion,baja_autoestima",querer molestar existencia
+"Todo me sale mal, siempre decepciono a todos.","depresion,baja_autoestima",salir decepcionir
+Mi cabeza me dice todo el tiempo que soy un fracaso.,"depresion,baja_autoestima",cabeza tiempo fracaso
+"Cuando sonrío es solo para que no me hagan preguntas, porque por dentro estoy roto.","depresion,baja_autoestima",sonreír hacer pregunta roto
+"No confío en mí mismo, y eso me hace sentir inútil.","depresion,baja_autoestima",confiar sentir inútil
+Cada vez que fallo me convenzo más de que soy un error.,"depresion,baja_autoestima",fallo convencer error
+Me siento invisible y al mismo tiempo una carga para todos.,"depresion,baja_autoestima",sentir invisible tiempo carga
+"Estoy tan vacío que ya no siento ni tristeza, solo cansancio.","depresion,baja_autoestima",vacío sentir tristeza cansancio
+Me frustro con facilidad porque siento que soy estúpido.,"depresion,baja_autoestima",frustrar facilidad sentir estúpido
+Evito hablar con los demás porque creo que no valgo su tiempo.,"depresion,baja_autoestima",evitar hablar valgo tiempo
+"No tengo energía para nada, y además soy un desastre en todo.","depresion,baja_autoestima",energía desastre
+"Odio cómo me veo, cómo hablo, cómo soy. Todo.","depresion,baja_autoestima",odio ver hablar
+"Me gustaría tener confianza, pero sé que siempre seré inseguro.","depresion,baja_autoestima",gustar confianza seré inseguro
+"No soporto estar conmigo mismo, pero tampoco quiero molestar a nadie más.","depresion,baja_autoestima",soportar querer molestar
+Siempre siento que estorbo cuando estoy en un grupo.,"depresion,baja_autoestima",sentir estorbo grupo
+No me atrevo a pedir ayuda porque siento que no la merezco.,"depresion,baja_autoestima",atrevir pedir ayuda sentir merecer
+Estoy atrapado en una tristeza que no puedo explicar y nadie lo nota.,"depresion,baja_autoestima",atrapado tristeza explicar notar
+A veces me pregunto si las cosas serían mejores sin mí.,"depresion,baja_autoestima",preguntar cosa ser mejor
+"Me esfuerzo pero nunca es suficiente, y eso me destruye por dentro.","depresion,baja_autoestima",esfuerzo suficiente destruir
+"Me siento inferior todo el tiempo, incluso cuando nadie me critica.","depresion,baja_autoestima",sentir inferior tiempo criticar
+No soy capaz de ver algo bueno en mí mismo.,"depresion,baja_autoestima",capaz
+Siento que mi familia estaría mejor si yo no existiera.,"depresion,baja_autoestima",sentir familia estar existir
+No tengo metas porque sé que no voy a lograr nada.,"depresion,baja_autoestima",meta lograr
+"Nadie se fija en mí, y cuando lo hacen es para decirme que estoy mal.","depresion,baja_autoestima",fijar decirme
+"Me gustaría ser otra persona, cualquiera menos yo.","depresion,baja_autoestima",gustar persona cualquiera
+"Cada vez que me equivoco, escucho una voz dentro que me insulta.","depresion,baja_autoestima",equivocar escuchar voz insultar
+"Aunque me digan cosas buenas, no las creo porque sé que no son verdad.","depresion,baja_autoestima",decir cosa
+Me encierro en mi cuarto porque no quiero que nadie me vea como soy.,"depresion,baja_autoestima",encierro cuarto querer ver
+"Cuando intento hablar de lo que siento, me siento ridículo.","depresion,baja_autoestima",intentar hablar sentir sentir ridículo
+"No tengo ilusiones, porque todo lo que deseo parece imposible para mí.","depresion,baja_autoestima",ilusión desear imposible
+"No entiendo por qué estoy tan triste todo el tiempo, pero me lo merezco.","depresion,baja_autoestima",entender triste tiempo merecer
+"Estoy cansado de fingir que soy fuerte, cuando en realidad no puedo con nada.","depresion,baja_autoestima",cansado fingir fuerte realidad
+"Ya no espero nada de nadie, ni de mí mismo.","depresion,baja_autoestima",esperar
+Siento que nunca seré suficiente para que alguien me quiera.,"depresion,baja_autoestima",sentir ser suficiente alguien querer
+"Mi vida es aburrida, vacía, y yo soy igual.","depresion,baja_autoestima",vida aburrido vacío
+Solo quiero dormir para no pensar en lo mucho que me odio.,"depresion,baja_autoestima",querer dormir pensar odiar

@@ -17,3 +17,6 @@ limpiarBD.py
 ActualizarBD.py
 
 IA/models/LFM2-1.2B-Q6_K.gguf
+IA/models/LFM2-1.2B-F16.gguf
+
+providencia.db

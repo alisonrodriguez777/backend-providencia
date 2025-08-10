@@ -53,16 +53,19 @@ def eliminar_sesion(sesion_id: int, db: Session ):
     db.commit()
     return sesion_data
 
+
 def crear_sesion(sesion: SesionCreate, db: Session):
     MINIMO_PALABRAS = 20
 
     def contar_palabras(texto: str) -> int:
         return len(texto.strip().split())
 
+    # Verificar que existe el paciente
     paciente = db.query(Paciente).filter(Paciente.id == sesion.id_paciente).first()
     if not paciente:
         raise HTTPException(status_code=404, detail="Paciente no encontrado")
 
+    # Validar longitud mínima del texto
     detalle_limpio = sesion.detalle.strip()
     if contar_palabras(detalle_limpio) < MINIMO_PALABRAS:
         raise HTTPException(
@@ -71,26 +74,55 @@ def crear_sesion(sesion: SesionCreate, db: Session):
         )
 
     try:
+        # Intentar generar diagnóstico
         diagnostico = generar_diagnostico(detalle_limpio)
 
+        # Validar si hay errores del sistema
+        if diagnostico.startswith("ERROR:"):
+            raise HTTPException(
+                status_code=500,
+                detail=f"Error en el sistema de diagnóstico: {diagnostico}"
+            )
+
         # Validar si el modelo respondió que la sesión no es válida
-        if "Sesión inválida" in diagnostico or "No se ha detectado una sesión terapéutica válida" in diagnostico:
+        if (diagnostico == "SESION_INVALIDA" or
+                "Sesión inválida" in diagnostico or
+                "No se ha detectado una sesión terapéutica válida" in diagnostico):
             raise HTTPException(
                 status_code=400,
                 detail="El texto proporcionado no parece ser una sesión terapéutica válida. No se generó diagnóstico."
             )
 
-    except RuntimeError as e:
-        raise HTTPException(status_code=500, detail=f"Error al generar diagnóstico: {str(e)}")
+    except HTTPException:
+        # Re-lanzar HTTPExceptions (errores de validación)
+        raise
 
-    nueva_sesion = Sesion(
-        id_paciente=sesion.id_paciente,
-        fecha=sesion.fecha,
-        detalle=detalle_limpio,
-        diagnostico=diagnostico
-    )
-    db.add(nueva_sesion)
-    db.commit()
-    db.refresh(nueva_sesion)
+    except Exception as e:
+        # Cualquier error del sistema - no guardar nada
+        raise HTTPException(
+            status_code=500,
+            detail=f"Error en el sistema de diagnóstico: {str(e)}"
+        )
 
-    return nueva_sesion
+    # Si llegamos aquí, el diagnóstico se generó correctamente
+    # Proceder a guardar en base de datos
+    try:
+        nueva_sesion = Sesion(
+            id_paciente=sesion.id_paciente,
+            fecha=sesion.fecha,
+            detalle=detalle_limpio,
+            diagnostico=diagnostico
+        )
+        db.add(nueva_sesion)
+        db.commit()
+        db.refresh(nueva_sesion)
+
+        return nueva_sesion
+
+    except Exception as e:
+        # Error al guardar en base de datos
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail=f"Error al guardar la sesión en la base de datos: {str(e)}"
+        )
