@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 from typing import List
 from sqlalchemy import func
 from crud import paciente as crud_paciente
+from crud.paciente import archivar_paciente
 from database.database import SessionLocal
 from models import models
 from schemas.paciente import Paciente, PacienteCreate, PacienteUpdate
@@ -23,6 +24,11 @@ def crear_paciente(paciente: PacienteCreate, db: Session = Depends(get_db)):
 def obtener_pacientes(db: Session = Depends(get_db)):
     return crud_paciente.obtener_pacientes(db)
 
+@router.get("/archivados", response_model=List[Paciente])
+def get_pacientes_archivados(db: Session = Depends(get_db)):
+    return crud_paciente.obtener_pacientes_archivados(db)
+
+
 @router.get("/{paciente_id}", response_model=Paciente)
 def obtener_paciente(paciente_id: int, db: Session = Depends(get_db)):
     return crud_paciente.obtener_paciente_id(db, paciente_id)
@@ -40,3 +46,16 @@ def editar(paciente_id: int, paciente_actualizado: PacienteUpdate, db: Session =
 @router.delete("/{paciente_id}", response_model=Paciente)
 def eliminar_paciente(paciente_id: int, db: Session = Depends(get_db)):
     return crud_paciente.eliminar_paciente(db, paciente_id)
+
+@router.patch("/{id}/archivar", response_model=Paciente)
+def patch_archivar_paciente(id: int, db: Session = Depends(get_db)):
+    return archivar_paciente(db, id)
+
+
+@router.get("/archivados", response_model=List[Paciente])
+def get_pacientes_archivados(db: Session = Depends(get_db)):
+    return crud_paciente.obtener_pacientes_archivados(db)
+
+@router.patch("/{id}/desarchivar", response_model=Paciente)
+def patch_desarchivar_paciente(id: int, db: Session = Depends(get_db)):
+    return crud_paciente.desarchivar_paciente(db, id)

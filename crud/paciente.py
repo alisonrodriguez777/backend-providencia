@@ -12,7 +12,7 @@ def crear_paciente(db:Session, paciente_data: PacienteCreate):
     return new_paciente
 
 def obtener_pacientes(db: Session):
-    return db.query(Paciente).all()
+    return db.query(Paciente).filter(Paciente.activo == True).all()
 
 def obtener_paciente_id(db: Session, id: int):
     paciente = db.get(Paciente, id)
@@ -20,11 +20,15 @@ def obtener_paciente_id(db: Session, id: int):
         raise HTTPException(status_code=404, detail="Paciente no encontrado")
     return paciente
 
-def buscar_paciente(db: Session, nombre: str = Query("", min_length=1)):
-    pacientes = db.query(Paciente).filter(
-        func.lower(Paciente.nombre).contains(func.lower(nombre))
-    ).all()
-    return pacientes
+def buscar_paciente(db: Session, nombre: str = Query(..., min_length=1)):
+    return (
+        db.query(Paciente)
+        .filter(
+            func.lower(Paciente.nombre).contains(func.lower(nombre)),
+            Paciente.activo == True
+        )
+        .all()
+    )
 
 
 def editar_paciente(db: Session, id: int, paciente: PacienteUpdate):
@@ -41,11 +45,29 @@ def eliminar_paciente(db: Session, id: int):
     db.commit()
     return paciente_bd
 
+def archivar_paciente(db: Session, id: int):
+    paciente_bd = db.get(Paciente, id)
+    if not paciente_bd:
+        raise HTTPException(status_code=404, detail="Paciente no encontrado")
+
+    paciente_bd.activo = False
+    db.commit()
+    db.refresh(paciente_bd)
+    return paciente_bd
+
+def obtener_pacientes_archivados(db: Session):
+    return db.query(Paciente).filter(Paciente.activo == False).all()
 
 
+def desarchivar_paciente(db: Session, id: int):
+    paciente_bd = db.get(Paciente, id)
+    if not paciente_bd:
+        raise HTTPException(status_code=404, detail="Paciente no encontrado")
 
-
-
+    paciente_bd.activo = True
+    db.commit()
+    db.refresh(paciente_bd)
+    return paciente_bd
 
 
 

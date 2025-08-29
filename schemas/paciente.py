@@ -11,10 +11,10 @@ class PacienteBase(BaseModel):
     unidad_educativa: str
     fecha_ingreso: date
     motivo_ingreso: str
+    activo: bool = True
 
 class PacienteCreate(PacienteBase):
     pass
-
 
 class PacienteUpdate(BaseModel):
     nombre: Optional[str]
@@ -24,10 +24,11 @@ class PacienteUpdate(BaseModel):
     unidad_educativa: Optional[str]
     fecha_ingreso: Optional[date]
     motivo_ingreso: Optional[str]
+    activo: Optional[bool]
 
 class Paciente(PacienteBase):
     id: int
-    antecedentes: List[Antecedente]  = []
+    antecedentes: List[Antecedente] = []
 
     class Config:
         from_attributes = True
