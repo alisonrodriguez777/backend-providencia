@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from database.database import engine, Base
-from routers import pacientes, sesiones, notas, speech_to_text, antecedentes, usuarios
+from routers import pacientes, sesiones, notas, speech_to_text, antecedentes, usuarios, dataset
 from fastapi.middleware.cors import CORSMiddleware
 
 Base.metadata.create_all(bind=engine)
@@ -24,6 +24,7 @@ app.include_router(antecedentes.router)
 app.include_router(notas.router)
 app.include_router(speech_to_text.router)
 app.include_router(usuarios.router)
+app.include_router(dataset.router)
 
 @app.get("/")
 def read_root():

@@ -1,0 +1,431 @@
+id,texto_transcripcion,etiqueta
+1,"No quiero salir de la cama, todo me parece inútil.",depresion
+2,Últimamente he perdido el interés en todo lo que solía disfrutar.,depresion
+3,"Me siento vacío y cansado todo el tiempo, incluso después de dormir.",depresion
+4,No tengo energía ni para comer o hablar con mi familia.,depresion
+5,"He pensado en desaparecer, pero no tengo el valor de hacer nada.",depresion
+6,"Desde que murió mi madre, no puedo levantar cabeza.",depresion
+7,"Me cuesta mucho concentrarme, y nada me emociona.",depresion
+8,"Siento una tristeza constante, sin razón aparente.",depresion
+9,"Nada tiene sentido, ni el trabajo ni mis relaciones.",depresion
+10,"Duermo mucho pero nunca descanso, sigo agotado.",depresion
+11,"Ya no me importa si como o no, he perdido el apetito completamente.",depresion
+12,Lloro sin razón y me siento desesperanzado sobre el futuro.,depresion
+13,No puedo disfrutar de las cosas que antes me hacían feliz como jugar.,depresion
+14,Me siento como si estuviera en un hoyo profundo del que no puedo salir.,depresion
+15,Prefiero estar solo porque siento que soy una carga para todos.,depresion
+16,"Todo me parece gris y sin color, como si nada tuviera vida.",depresion
+17,"No tengo ganas de hacer nada, ni siquiera ver televisión.",depresion
+18,Siento un peso enorme en el pecho que no me deja respirar bien.,depresion
+19,He dejado de cuidar mi higiene personal porque no me importa.,depresion
+20,Pienso que sería mejor si no hubiera nacido.,depresion
+21,Me levanto cansado aunque haya dormido muchas horas.,depresion
+22,Ya no hablo con mis amigos porque no tengo energía.,depresion
+23,"Siento que estoy viviendo en cámara lenta, todo me cuesta mucho.",depresion
+24,"No puedo concentrarme en mis tareas escolares, se me olvida todo.",depresion
+25,Tengo pesadillas constantes y me despierto asustado.,depresion
+26,"Siento que no sirvo para nada, siempre fracaso.",baja_autoestima
+27,No me considero una persona valiosa.,baja_autoestima
+28,Creo que todos me ven como una molestia.,baja_autoestima
+29,No merezco que nadie me quiera o me respete.,baja_autoestima
+30,"Siempre cometo errores, soy torpe e inútil.",baja_autoestima
+31,"Me cuesta aceptar cumplidos, no creo que sean sinceros.",baja_autoestima
+32,Evito hablar con otros porque pienso que soy inferior.,baja_autoestima
+33,No tengo confianza en mis habilidades.,baja_autoestima
+34,Siento que no encajo en ningún lugar.,baja_autoestima
+35,Pienso que mi opinión nunca es importante.,baja_autoestima
+36,Siempre me comparo con otros y salgo perdiendo.,baja_autoestima
+37,Creo que soy feo y que nadie querría ser mi amigo.,baja_autoestima
+38,"Cuando algo sale mal, siempre es mi culpa.",baja_autoestima
+39,No me atrevo a participar en clase porque seguro digo algo tonto.,baja_autoestima
+40,Pienso que mis padres estarían mejor sin mí.,baja_autoestima
+41,Evito los espejos porque no me gusta lo que veo.,baja_autoestima
+42,Creo que todo lo que hago está mal.,baja_autoestima
+43,No merezco tener cosas buenas en mi vida.,baja_autoestima
+44,Siento que soy una decepción para mi familia.,baja_autoestima
+45,Prefiero quedarme callado porque mis ideas no valen nada.,baja_autoestima
+46,No soy lo suficientemente inteligente como los demás.,baja_autoestima
+47,Siempre elijo quedarme atrás porque no soy bueno en nada.,baja_autoestima
+48,Creo que la gente habla mal de mí cuando no estoy.,baja_autoestima
+49,No me atrevo a intentar cosas nuevas porque seguro fallo.,baja_autoestima
+50,Siento que ocupo demasiado espacio y molesto a todos.,baja_autoestima
+51,Golpeé la pared porque estaba furioso.,mala_conducta
+52,Grité a mi madre y luego rompí cosas en mi cuarto.,mala_conducta
+53,Empujé a un compañero porque se burló de mí.,mala_conducta
+54,Me sacaron del colegio por pelearme otra vez.,mala_conducta
+55,"No puedo controlar mi ira, y a veces lanzo cosas.",mala_conducta
+56,Dañé los útiles escolares de otro niño por venganza.,mala_conducta
+57,No sigo las reglas porque me molestan los adultos.,mala_conducta
+58,Reacciono con violencia cuando me critican.,mala_conducta
+59,Me insultaron y respondí golpeando la mesa.,mala_conducta
+60,He sido suspendido por conducta agresiva varias veces.,mala_conducta
+61,Rayé las paredes del baño del colegio con malas palabras.,mala_conducta
+62,Escondí las cosas de mi hermana porque me molestó.,mala_conducta
+63,Mentí a mis padres sobre haber hecho la tarea.,mala_conducta
+64,Robé dinero del monedero de mi mamá para comprar dulces.,mala_conducta
+65,Amenacé a un niño más pequeño porque quería su almuerzo.,mala_conducta
+66,Falté a clases sin permiso para ir a jugar videojuegos.,mala_conducta
+67,Rompí el teléfono de mi papá porque me regañó.,mala_conducta
+68,Empujé a mi abuela cuando me dijo que no podía salir.,mala_conducta
+69,Tiré mi mochila al suelo y pisé mis cuadernos.,mala_conducta
+70,Insulté a la maestra cuando me llamó la atención.,mala_conducta
+71,Escupí a un compañero que no me prestó su juguete.,mala_conducta
+72,Rompi la ventana de mi cuarto con una pelota a propósito.,mala_conducta
+73,No hice caso cuando me dijeron que me calmara.,mala_conducta
+74,Tiré comida al suelo porque no me gustó.,mala_conducta
+75,Arranqué las páginas de mi libro de texto por rabia.,mala_conducta
+76,"Me siento muy triste y creo que no valgo nada, todo es mi culpa.","depresion,baja_autoestima"
+77,No tengo energía para nada y además pienso que soy un fracaso.,"depresion,baja_autoestima"
+78,Estoy siempre cansado y creo que soy una carga para mi familia.,"depresion,baja_autoestima"
+79,Ya no disfruto nada y siento que no sirvo para nada.,"depresion,baja_autoestima"
+80,Lloro mucho y pienso que nadie me querría si me conociera realmente.,"depresion,baja_autoestima"
+81,Me siento vacío por dentro y creo que soy inferior a todos.,"depresion,baja_autoestima"
+82,No tengo ganas de levantarme porque soy inútil de todas formas.,"depresion,baja_autoestima"
+83,Todo me parece sin sentido y encima soy torpe para todo.,"depresion,baja_autoestima"
+84,Duermo mucho pero sueño que soy un fracaso y todos me odian.,"depresion,baja_autoestima"
+85,Perdí interés en todo y además no soy bueno en nada.,"depresion,baja_autoestima"
+86,Estoy muy triste y por eso golpeo cosas cuando me molesto.,"depresion,mala_conducta"
+87,No tengo energía pero cuando algo me frustra exploto en rabia.,"depresion,mala_conducta"
+88,Me siento desesperanzado y por eso no me importa romper reglas.,"depresion,mala_conducta"
+89,Lloro mucho y después grito a todo el mundo.,"depresion,mala_conducta"
+90,Ya nada me importa así que hago lo que se me ocurre sin pensar.,"depresion,mala_conducta"
+91,Me siento vacío y lleno de ira al mismo tiempo.,"depresion,mala_conducta"
+92,No duermo bien y por eso estoy irritable y agresivo todo el día.,"depresion,mala_conducta"
+93,Perdí el interés en todo y ahora solo siento rabia.,"depresion,mala_conducta"
+94,Estoy triste y cansado pero exploto por cualquier cosa.,"depresion,mala_conducta"
+95,No tengo esperanza y por eso destruyo mis cosas.,"depresion,mala_conducta"
+96,Creo que soy inútil y por eso me desquito golpeando.,"baja_autoestima,mala_conducta"
+97,No me considero valioso y cuando alguien me critica me pongo agresivo.,"baja_autoestima,mala_conducta"
+98,Pienso que todos me ven mal así que prefiero atacar primero.,"baja_autoestima,mala_conducta"
+99,Me siento inferior y por eso necesito demostrar que soy fuerte.,"baja_autoestima,mala_conducta"
+100,Creo que no sirvo para nada y eso me da mucha rabia.,"baja_autoestima,mala_conducta"
+101,No confío en mí mismo y por eso reacciono mal cuando me señalan errores.,"baja_autoestima,mala_conducta"
+102,Siento que no encajo y por eso me comporto mal para llamar la atención.,"baja_autoestima,mala_conducta"
+103,Creo que soy un fracaso y eso me hace enojar con todo el mundo.,"baja_autoestima,mala_conducta"
+104,No me acepto como soy y por eso busco pelea con otros.,"baja_autoestima,mala_conducta"
+105,Pienso que mi opinión no vale y por eso prefiero usar la fuerza.,"baja_autoestima,mala_conducta"
+106,"Me siento muy triste, creo que no valgo nada y por eso rompo cosas cuando me enojo.","depresion,baja_autoestima,mala_conducta"
+107,"No tengo energía, me considero inútil y además me peleo con todos.","depresion,baja_autoestima,mala_conducta"
+108,"Lloro mucho, pienso que soy un fracaso y exploto en rabia sin control.","depresion,baja_autoestima,mala_conducta"
+109,"Ya nada me importa, no me quiero nada y por eso me porto mal.","depresion,baja_autoestima,mala_conducta"
+110,"Estoy siempre cansado, creo que molesto a todos y reacciono con violencia.","depresion,baja_autoestima,mala_conducta"
+111,"Me siento vacío, pienso que no sirvo y por eso busco pelea.","depresion,baja_autoestima,mala_conducta"
+112,"Perdí interés en todo, me veo como basura y destruyo lo que encuentro.","depresion,baja_autoestima,mala_conducta"
+113,"No duermo bien, me odio a mí mismo y golpeo cuando me frustro.","depresion,baja_autoestima,mala_conducta"
+114,"Todo me parece sin sentido, creo que soy inferior y me desquito con otros.","depresion,baja_autoestima,mala_conducta"
+115,"Tengo pesadillas, pienso que no merezco amor y por eso me comporto agresivamente.","depresion,baja_autoestima,mala_conducta"
+116,"Desde que cambié de escuela no he podido adaptarme, me siento perdido.",depresion
+117,Los fines de semana me quedo en cama viendo el techo durante horas.,depresion
+118,No logro sentir alegría ni cuando pasan cosas buenas.,depresion
+119,He bajado mucho de peso porque no tengo hambre nunca.,depresion
+120,Siento como si tuviera una nube negra siguiéndome a todas partes.,depresion
+121,Ya no me río con los chistes que antes me parecían graciosos.,depresion
+122,Tengo ganas de llorar todo el tiempo sin saber por qué.,depresion
+123,Me cuesta trabajo levantarme para ir al baño.,depresion
+124,Siento que vivo en un mundo diferente al de los demás.,depresion
+125,No puedo imaginar un futuro donde sea feliz.,depresion
+126,Cuando alguien me felicita pienso que es por lástima.,baja_autoestima
+127,Evito participar en actividades porque creo que voy a quedar mal.,baja_autoestima
+128,Pienso que mis padres me querían más cuando era más pequeño.,baja_autoestima
+129,No me atrevo a expresar mis gustos porque pueden burlarse.,baja_autoestima
+130,Creo que si la gente me conociera realmente no les gustaría.,baja_autoestima
+131,Siempre pido disculpas aunque no haya hecho nada malo.,baja_autoestima
+132,"Pienso que mis logros son solo suerte, no mérito mío.",baja_autoestima
+133,Me da pánico hablar en público porque todos van a notar que soy tonto.,baja_autoestima
+134,Creo que mis hermanos son mejores que yo en todo.,baja_autoestima
+135,No me defiendo cuando me molestan porque creo que me lo merezco.,baja_autoestima
+136,Rayé el carro del vecino porque su música me molesta.,mala_conducta
+137,Le grité groserías a mi abuela cuando me regañó.,mala_conducta
+138,Tiré mi almuerzo a la basura para que mi mamá se preocupara.,mala_conducta
+139,Hice trampa en el examen y cuando me cacharon negué todo.,mala_conducta
+140,Empujé a mi primo pequeño porque quería el control del videojuego.,mala_conducta
+141,Rompí el juguete favorito de mi hermana por venganza.,mala_conducta
+142,No hice la tarea a propósito para molestar a la maestra.,mala_conducta
+143,Aventé piedras a los perros del parque.,mala_conducta
+144,Escribí malas palabras en el pizarrón cuando no había nadie.,mala_conducta
+145,Le quité el dinero del recreo a un niño más pequeño.,mala_conducta
+146,"No quiero salir de la cama, todo me parece inútil.",depresion
+147,Últimamente he perdido el interés en todo lo que solía disfrutar.,depresion
+148,"Me siento vacío y cansado todo el tiempo, incluso después de dormir.",depresion
+149,No tengo energía ni para comer o hablar con mi familia.,depresion
+150,"He pensado en desaparecer, pero no tengo el valor de hacer nada.",depresion
+151,"Desde que murió mi madre, no puedo levantar cabeza.",depresion
+152,"Me cuesta mucho concentrarme, y nada me emociona.",depresion
+153,"Siento una tristeza constante, sin razón aparente.",depresion
+154,"Nada tiene sentido, ni el trabajo ni mis relaciones.",depresion
+155,"Duermo mucho pero nunca descanso, sigo agotado.",depresion
+156,"Siento que no sirvo para nada, siempre fracaso.",baja_autoestima
+157,No me considero una persona valiosa.,baja_autoestima
+158,Creo que todos me ven como una molestia.,baja_autoestima
+159,No merezco que nadie me quiera o me respete.,baja_autoestima
+160,"Siempre cometo errores, soy torpe e inútil.",baja_autoestima
+161,"Me cuesta aceptar cumplidos, no creo que sean sinceros.",baja_autoestima
+162,Evito hablar con otros porque pienso que soy inferior.,baja_autoestima
+163,No tengo confianza en mis habilidades.,baja_autoestima
+164,Siento que no encajo en ningún lugar.,baja_autoestima
+165,Pienso que mi opinión nunca es importante.,baja_autoestima
+166,Golpeé la pared porque estaba furioso.,mala_conducta
+167,Grité a mi madre y luego rompé cosas en mi cuarto.,mala_conducta
+168,Empujé a un compañero porque se burló de mí.,mala_conducta
+169,Me sacaron del colegio por pelearme otra vez.,mala_conducta
+170,"No puedo controlar mi ira, y a veces lanzo cosas.",mala_conducta
+171,Dañé los útiles escolares de otro niño por venganza.,mala_conducta
+172,No sigo las reglas porque me molestan los adultos.,mala_conducta
+173,Reacciono con violencia cuando me critican.,mala_conducta
+174,Me insultaron y respondí golpeando la mesa.,mala_conducta
+175,He sido suspendido por conducta agresiva varias veces.,mala_conducta
+176,Me da mucho miedo hablar en clase porque todos se van a reír de mí si me equivoco,baja_autoestima
+177,No levanto la mano aunque sepa la respuesta porque pienso que voy a decir algo tonto,baja_autoestima
+178,Me escondo en el recreo porque no quiero que noten que estoy solo,baja_autoestima
+179,Me como las uñas cuando estoy nervioso en el colegio hasta que sangran,baja_autoestima
+180,Prefiero no participar para que no se den cuenta de que no soy inteligente,baja_autoestima
+181,"Me da vergüenza todo lo que hago, hasta respirar fuerte me da pena",baja_autoestima
+182,No hablo en clase pero en casa sí porque mi familia no me juzga,baja_autoestima
+183,Me sudan las manos cuando tengo que hablar en público,baja_autoestima
+184,No hago la tarea porque tengo miedo de que esté mal,baja_autoestima
+185,Me quedo callado cuando me preguntan algo aunque sepa la respuesta,baja_autoestima
+186,Evito a mis compañeros porque creo que no les caigo bien,baja_autoestima
+187,No juego con otros porque siempre pierdo y se burlan,baja_autoestima
+188,Me da pánico leer en voz alta porque me trabé una vez,baja_autoestima
+189,Finjo estar enfermo para no ir al colegio cuando hay presentaciones,baja_autoestima
+190,Me siento en el fondo del salón para que no me vean,baja_autoestima
+191,Cuando me elogian pienso que es por lástima,baja_autoestima
+192,No me defiendo cuando me molestan porque creo que me lo merezco,baja_autoestima
+193,Evito los espejos porque no me gusta como me veo,baja_autoestima
+194,Siempre pido disculpas aunque no haya hecho nada malo,baja_autoestima
+195,Me da terror equivocarme delante de otros,baja_autoestima
+196,Prefiero quedarme callado porque mis ideas no valen nada,baja_autoestima
+197,No me atrevo a expresar mis gustos porque pueden burlarse,baja_autoestima
+198,Creo que si la gente me conociera realmente no les gustaría,baja_autoestima
+199,Me tiemblan las manos cuando tengo que escribir en el pizarrón,baja_autoestima
+200,No participo en juegos porque tengo miedo de hacer el ridículo,baja_autoestima
+201,"Ya no me importa si como o no, he perdido el apetito completamente",depresion
+202,Lloro sin razón y me siento desesperanzado sobre el futuro,depresion
+203,No puedo disfrutar de las cosas que antes me hacían feliz como jugar,depresion
+204,Me siento como si estuviera en un hoyo profundo del que no puedo salir,depresion
+205,Prefiero estar solo porque siento que soy una carga para todos,depresion
+206,"Todo me parece gris y sin color, como si nada tuviera vida",depresion
+207,"No tengo ganas de hacer nada, ni siquiera ver televisión",depresion
+208,Siento un peso enorme en el pecho que no me deja respirar bien,depresion
+209,He dejado de cuidar mi higiene personal porque no me importa,depresion
+210,Pienso que sería mejor si no hubiera nacido,depresion
+211,Me levanto cansado aunque haya dormido muchas horas,depresion
+212,Ya no hablo con mis amigos porque no tengo energía,depresion
+213,"Siento que estoy viviendo en cámara lenta, todo me cuesta mucho",depresion
+214,"No puedo concentrarme en mis tareas escolares, se me olvida todo",depresion
+215,Tengo pesadillas constantes y me despierto asustado,depresion
+216,Los fines de semana me quedo en cama viendo el techo durante horas,depresion
+217,No logro sentir alegría ni cuando pasan cosas buenas,depresion
+218,He bajado mucho de peso porque no tengo hambre nunca,depresion
+219,Siento como si tuviera una nube negra siguiéndome a todas partes,depresion
+220,Ya no me río con los chistes que antes me parecían graciosos,depresion
+221,Tengo ganas de llorar todo el tiempo sin saber por qué,depresion
+222,Me cuesta trabajo levantarme para ir al baño,depresion
+223,Siento que vivo en un mundo diferente al de los demás,depresion
+224,No puedo imaginar un futuro donde sea feliz,depresion
+225,Rayé el carro del vecino porque su música me molesta,mala_conducta
+226,Le grité groserías a mi abuela cuando me regañó,mala_conducta
+227,Tiré mi almuerzo a la basura para que mi mamá se preocupara,mala_conducta
+228,Hice trampa en el examen y cuando me cacharon negué todo,mala_conducta
+229,Empujé a mi primo pequeño porque quería el control del videojuego,mala_conducta
+230,Rompí el juguete favorito de mi hermana por venganza,mala_conducta
+231,No hice la tarea a propósito para molestar a la maestra,mala_conducta
+232,Aventé piedras a los perros del parque,mala_conducta
+233,Escribí malas palabras en el pizarrón cuando no había nadie,mala_conducta
+234,Le quité el dinero del recreo a un niño más pequeño,mala_conducta
+235,Rayé las paredes del baño del colegio con malas palabras,mala_conducta
+236,Escondí las cosas de mi hermana porque me molestó,mala_conducta
+237,Mentí a mis padres sobre haber hecho la tarea,mala_conducta
+238,Robé dinero del monedero de mi mamá para comprar dulces,mala_conducta
+239,Amenacé a un niño más pequeño porque quería su almuerzo,mala_conducta
+240,Falté a clases sin permiso para ir a jugar videojuegos,mala_conducta
+241,Rompí el teléfono de mi papá porque me regañó,mala_conducta
+242,Empujé a mi abuela cuando me dijo que no podía salir,mala_conducta
+243,Tiré mi mochila al suelo y pisé mis cuadernos,mala_conducta
+244,Insulté a la maestra cuando me llamó la atención,mala_conducta
+245,Escupí a un compañero que no me prestó su juguete,mala_conducta
+246,Rompí la ventana de mi cuarto con una pelota a propósito,mala_conducta
+247,No hice caso cuando me dijeron que me calmara,mala_conducta
+248,Tiré comida al suelo porque no me gustó,mala_conducta
+249,Arranqué las páginas de mi libro de texto por rabia,mala_conducta
+250,"Me siento muy triste y creo que no valgo nada, todo es mi culpa","depresion,baja_autoestima"
+251,No tengo energía para nada y además pienso que soy un fracaso,"depresion,baja_autoestima"
+252,Estoy siempre cansado y creo que soy una carga para mi familia,"depresion,baja_autoestima"
+253,Ya no disfruto nada y siento que no sirvo para nada,"depresion,baja_autoestima"
+254,Lloro mucho y pienso que nadie me querría si me conociera realmente,"depresion,baja_autoestima"
+255,Me siento vacío por dentro y creo que soy inferior a todos,"depresion,baja_autoestima"
+256,No tengo ganas de levantarme porque soy inútil de todas formas,"depresion,baja_autoestima"
+257,Todo me parece sin sentido y encima soy torpe para todo,"depresion,baja_autoestima"
+258,Duermo mucho pero sueño que soy un fracaso y todos me odian,"depresion,baja_autoestima"
+259,Perdí interés en todo y además no soy bueno en nada,"depresion,baja_autoestima"
+260,"Lloro en silencio porque no quiero molestar, creo que no merezco ayuda","depresion,baja_autoestima"
+261,Me siento triste todo el tiempo y pienso que soy feo,"depresion,baja_autoestima"
+262,No tengo fuerzas ni para bañarme y creo que huelo mal,"depresion,baja_autoestima"
+263,Estoy siempre triste y me da vergüenza que me vean así,"depresion,baja_autoestima"
+264,No puedo concentrarme y creo que soy tonto,"depresion,baja_autoestima"
+265,Estoy muy triste y por eso golpeo cosas cuando me molesto,"depresion,mala_conducta"
+266,No tengo energía pero cuando algo me frustra exploto en rabia,"depresion,mala_conducta"
+267,Me siento desesperanzado y por eso no me importa romper reglas,"depresion,mala_conducta"
+268,Lloro mucho y después grito a todo el mundo,"depresion,mala_conducta"
+269,Ya nada me importa así que hago lo que se me ocurre sin pensar,"depresion,mala_conducta"
+270,Me siento vacío y lleno de ira al mismo tiempo,"depresion,mala_conducta"
+271,No duermo bien y por eso estoy irritable y agresivo todo el día,"depresion,mala_conducta"
+272,Perdí el interés en todo y ahora solo siento rabia,"depresion,mala_conducta"
+273,Estoy triste y cansado pero exploto por cualquier cosa,"depresion,mala_conducta"
+274,No tengo esperanza y por eso destruyo mis cosas,"depresion,mala_conducta"
+275,Me siento mal todo el tiempo y rompo cosas para desahogarme,"depresion,mala_conducta"
+276,Lloro de frustración y luego golpeo la pared,"depresion,mala_conducta"
+277,Estoy deprimido y enojado con el mundo,"depresion,mala_conducta"
+278,No me importa nada así que hago travesuras,"depresion,mala_conducta"
+279,Estoy triste y por eso me porto mal para llamar la atención,"depresion,mala_conducta"
+280,Creo que soy inútil y por eso me desquito golpeando,"baja_autoestima,mala_conducta"
+281,No me considero valioso y cuando alguien me critica me pongo agresivo,"baja_autoestima,mala_conducta"
+282,Pienso que todos me ven mal así que prefiero atacar primero,"baja_autoestima,mala_conducta"
+283,Me siento inferior y por eso necesito demostrar que soy fuerte,"baja_autoestima,mala_conducta"
+284,Creo que no sirvo para nada y eso me da mucha rabia,"baja_autoestima,mala_conducta"
+285,No confío en mí mismo y por eso reacciono mal cuando me señalan errores,"baja_autoestima,mala_conducta"
+286,Siento que no encajo y por eso me comporto mal para llamar la atención,"baja_autoestima,mala_conducta"
+287,Creo que soy un fracaso y eso me hace enojar con todo el mundo,"baja_autoestima,mala_conducta"
+288,No me acepto como soy y por eso busco pelea con otros,"baja_autoestima,mala_conducta"
+289,Pienso que mi opinión no vale y por eso prefiero usar la fuerza,"baja_autoestima,mala_conducta"
+290,Me siento tonto y por eso empujo a otros cuando se ríen,"baja_autoestima,mala_conducta"
+291,Creo que soy feo y por eso dañé el espejo del baño,"baja_autoestima,mala_conducta"
+292,No me considero importante así que rompo cosas para que me noten,"baja_autoestima,mala_conducta"
+293,Pienso que no le caigo bien a nadie y por eso los molesto,"baja_autoestima,mala_conducta"
+294,Me avergüenzo de mí mismo y exploto cuando alguien me mira,"baja_autoestima,mala_conducta"
+295,"Me siento muy triste, creo que no valgo nada y por eso rompo cosas cuando me enojo","depresion,baja_autoestima,mala_conducta"
+296,"No tengo energía, me considero inútil y además me peleo con todos","depresion,baja_autoestima,mala_conducta"
+297,"Lloro mucho, pienso que soy un fracaso y exploto en rabia sin control","depresion,baja_autoestima,mala_conducta"
+298,"Ya nada me importa, no me quiero nada y por eso me porto mal","depresion,baja_autoestima,mala_conducta"
+299,"Estoy siempre cansado, creo que molesto a todos y reacciono con violencia","depresion,baja_autoestima,mala_conducta"
+300,"Me siento vacío, pienso que no sirvo y por eso busco pelea","depresion,baja_autoestima,mala_conducta"
+301,"Perdí interés en todo, me veo como basura y destruyo lo que encuentro","depresion,baja_autoestima,mala_conducta"
+302,"No duermo bien, me odio a mí mismo y golpeo cuando me frustro","depresion,baja_autoestima,mala_conducta"
+303,"Todo me parece sin sentido, creo que soy inferior y me desquito con otros","depresion,baja_autoestima,mala_conducta"
+304,"Tengo pesadillas, pienso que no merezco amor y por eso me comporto agresivamente","depresion,baja_autoestima,mala_conducta"
+305,"Estoy deprimido, me siento inútil y rompo cosas para desahogarme","depresion,baja_autoestima,mala_conducta"
+306,"Lloro de tristeza y vergüenza, luego golpeo la pared","depresion,baja_autoestima,mala_conducta"
+307,"Me siento mal conmigo mismo, triste y enojado con todos","depresion,baja_autoestima,mala_conducta"
+308,"No valgo nada, estoy deprimido y por eso me porto mal","depresion,baja_autoestima,mala_conducta"
+309,"Odio mi vida, me odio a mí mismo y odio a los demás","depresion,baja_autoestima,mala_conducta"
+310,No hablo en clase porque me da vergüenza pero en casa sí hablo,baja_autoestima
+311,Me escondo en el recreo para que no me vean comiendo solo,baja_autoestima
+312,Me como las uñas hasta sangrar cuando estoy nervioso,baja_autoestima
+313,Finjo estar enfermo para no ir al colegio cuando hay exámenes,baja_autoestima
+314,No entrego las tareas porque tengo miedo de que estén mal,baja_autoestima
+315,Me quedo callado cuando me hacen bullying porque creo que me lo merezco,baja_autoestima
+316,Evito jugar con otros porque siempre pierdo y se burlan,baja_autoestima
+317,Me da pánico hablar en público desde que me trabé leyendo,baja_autoestima
+318,Prefiero sentarme solo en el comedor para que no me juzguen,baja_autoestima
+319,Pateé la puerta cuando me dijeron que no podía salir,mala_conducta
+320,Tiré todos mis juguetes al suelo porque estaba enojado,mala_conducta
+321,Mordí a mi hermano cuando me quitó mi tablet,mala_conducta
+322,Rayé la mesa del comedor con un clavo por coraje,mala_conducta
+323,Aventé mi plato de comida contra la pared,mala_conducta
+324,Rompí mis lentes a propósito para que me compraran otros,mala_conducta
+325,Jalé el cabello de mi prima porque no me prestó su muñeca,mala_conducta
+326,Escupí la medicina porque sabía feo,mala_conducta
+327,Patee a mi perro porque me orinó mis zapatos,mala_conducta
+328,Rompí la regla de mi compañero porque me caía mal,mala_conducta
+329,Lloro casi todos los días y no sé por qué.,depresion
+330,"Nada me emociona, ni siquiera las cosas que antes me gustaban.",depresion
+331,Siento como si estuviera atrapado en un pozo sin salida.,depresion
+332,"Me duele el cuerpo pero no estoy enfermo, solo triste.",depresion
+333,Últimamente me cuesta respirar del miedo que siento todo el día.,depresion
+334,No tengo fuerzas para salir de la cama por las mañanas.,depresion
+335,"A veces pienso que si desaparezco, nadie se daría cuenta.",depresion
+336,"No sé cómo explicar lo que siento, pero me duele estar vivo.",depresion
+337,Siento que cargo un peso que no puedo soltar nunca.,depresion
+338,"Me da igual si las cosas salen mal, ya no me importa nada.",depresion
+339,Soy torpe para todo lo que intento hacer.,baja_autoestima
+340,"Siempre arruino las cosas, no sirvo para nada.",baja_autoestima
+341,Creo que todos son mejores que yo en todo.,baja_autoestima
+342,Me da vergüenza hablar porque seguro digo algo tonto.,baja_autoestima
+343,"No me gusta cómo soy, ojalá fuera diferente.",baja_autoestima
+344,Me comparo con los demás y siempre salgo perdiendo.,baja_autoestima
+345,No me siento capaz de hacer nada bien.,baja_autoestima
+346,Evito participar porque sé que lo haré mal.,baja_autoestima
+347,Siento que no merezco que me traten bien.,baja_autoestima
+348,"Cuando me miran, pienso que se burlan de mí.",baja_autoestima
+349,Estoy tan molesto conmigo que tiré mis cosas al suelo y grité.,"depresion,mala_conducta"
+350,"No quiero ver a nadie, y por eso empujé a todos en el recreo.","depresion,mala_conducta"
+351,Me sentía tan mal que rompí el cuaderno sin razón.,"depresion,mala_conducta"
+352,Insulté a mi mejor amigo porque no supe cómo pedir ayuda.,"depresion,mala_conducta"
+353,Rompí el control del televisor porque sentía una rabia que no entiendo.,"depresion,mala_conducta"
+354,A veces golpeo la pared porque me siento inútil.,"depresion,mala_conducta"
+355,Estaba tan triste que tiré la comida al piso sin razón.,"depresion,mala_conducta"
+356,No hablé con nadie y terminé gritando cuando me hablaron.,"depresion,mala_conducta"
+357,Estuve todo el día apagado y al final lancé mi mochila por rabia.,"depresion,mala_conducta"
+358,Empujé a un compañero porque no sabía cómo decir que necesitaba estar solo.,"depresion,mala_conducta"
+359,Me siento tan inútil que rompí mi dibujo en clase.,"baja_autoestima,mala_conducta"
+360,Grité en clase porque pensé que nadie me tomaría en cuenta si no lo hacía.,"baja_autoestima,mala_conducta"
+361,"No quería participar porque me siento tonto, así que pateé la silla.","baja_autoestima,mala_conducta"
+362,Me escondí en el baño y rayé la pared porque odio cómo soy.,"baja_autoestima,mala_conducta"
+363,"Me dijeron que lo hice bien, pero no lo creí y rompí mi trabajo.","baja_autoestima,mala_conducta"
+364,"Cuando me llaman para exponer, me pongo mal y hago un berrinche.","baja_autoestima,mala_conducta"
+365,Me burlo de otros porque no quiero que se fijen en mis errores.,"baja_autoestima,mala_conducta"
+366,Dije algo grosero para que los demás no noten que estoy inseguro.,"baja_autoestima,mala_conducta"
+367,"No me gusta que me miren, así que actúo mal para que me dejen solo.","baja_autoestima,mala_conducta"
+368,Me escondo y lanzo cosas cuando me siento menos que los demás.,"baja_autoestima,mala_conducta"
+369,"Estoy tan vacío que grité, lloré y rompí mis juguetes.","depresion,baja_autoestima,mala_conducta"
+370,Me odio tanto que le pegué a mi muñeca y lloré después.,"depresion,baja_autoestima,mala_conducta"
+371,Me siento un fracaso y por eso insulté a mi profesor.,"depresion,baja_autoestima,mala_conducta"
+372,"Nada tiene sentido, así que rayé las paredes y me encerré.","depresion,baja_autoestima,mala_conducta"
+373,Me puse tan mal que tiré mi comida y luego lloré solo.,"depresion,baja_autoestima,mala_conducta"
+374,"Odio todo de mí, así que rompí mi cuaderno y no hablé con nadie.","depresion,baja_autoestima,mala_conducta"
+375,"Estoy harto de sentirme inútil, por eso empujé a todos.","depresion,baja_autoestima,mala_conducta"
+376,"No soporto lo que siento, así que rompí mi tarea y grité a todos.","depresion,baja_autoestima,mala_conducta"
+377,Me cuesta respirar de tristeza y lancé mi mochila por la ventana.,"depresion,baja_autoestima,mala_conducta"
+378,"Pensé que era una molestia, así que me encerré y tiré todo al suelo.","depresion,baja_autoestima,mala_conducta"
+379,Siento que no sirvo para nada y ya no me dan ganas de levantarme.,"depresion,baja_autoestima"
+380,"No veo sentido a nada, y sé que soy un estorbo para todos.","depresion,baja_autoestima"
+381,"Me miro al espejo y me odio. Además, estoy siempre triste.","depresion,baja_autoestima"
+382,"Pienso que todos estarían mejor sin mí, porque no valgo nada.","depresion,baja_autoestima"
+383,"Me cuesta respirar, y encima no soy bueno en nada.","depresion,baja_autoestima"
+384,A veces solo quiero desaparecer porque no aporto nada a nadie.,"depresion,baja_autoestima"
+385,Estoy cansado de fingir que estoy bien cuando por dentro me siento basura.,"depresion,baja_autoestima"
+386,"Soy una decepción para todos, no puedo hacer nada bien.","depresion,baja_autoestima"
+387,"Siento que nadie me entiende, y quizás sea porque no valgo la pena.","depresion,baja_autoestima"
+388,"No quiero hacer nada, no puedo hacer nada, y no soy nadie.","depresion,baja_autoestima"
+389,"Cada día me cuesta más fingir que estoy bien, y no me soporto.","depresion,baja_autoestima"
+390,"Cuando hablo siento que solo digo tonterías, mejor sería callarme siempre.","depresion,baja_autoestima"
+391,"No tengo motivación, todo me parece inútil y yo también lo soy.","depresion,baja_autoestima"
+392,"Estoy solo, pero es lógico, nadie quiere estar con alguien como yo.","depresion,baja_autoestima"
+393,No quiero molestar a nadie más con mi existencia.,"depresion,baja_autoestima"
+394,"Todo me sale mal, siempre decepciono a todos.","depresion,baja_autoestima"
+395,Mi cabeza me dice todo el tiempo que soy un fracaso.,"depresion,baja_autoestima"
+396,"Cuando sonrío es solo para que no me hagan preguntas, porque por dentro estoy roto.","depresion,baja_autoestima"
+397,"No confío en mí mismo, y eso me hace sentir inútil.","depresion,baja_autoestima"
+398,Cada vez que fallo me convenzo más de que soy un error.,"depresion,baja_autoestima"
+399,Me siento invisible y al mismo tiempo una carga para todos.,"depresion,baja_autoestima"
+400,"Estoy tan vacío que ya no siento ni tristeza, solo cansancio.","depresion,baja_autoestima"
+401,Me frustro con facilidad porque siento que soy estúpido.,"depresion,baja_autoestima"
+402,Evito hablar con los demás porque creo que no valgo su tiempo.,"depresion,baja_autoestima"
+403,"No tengo energía para nada, y además soy un desastre en todo.","depresion,baja_autoestima"
+404,"Odio cómo me veo, cómo hablo, cómo soy. Todo.","depresion,baja_autoestima"
+405,"Me gustaría tener confianza, pero sé que siempre seré inseguro.","depresion,baja_autoestima"
+406,"No soporto estar conmigo mismo, pero tampoco quiero molestar a nadie más.","depresion,baja_autoestima"
+407,Siempre siento que estorbo cuando estoy en un grupo.,"depresion,baja_autoestima"
+408,No me atrevo a pedir ayuda porque siento que no la merezco.,"depresion,baja_autoestima"
+409,Estoy atrapado en una tristeza que no puedo explicar y nadie lo nota.,"depresion,baja_autoestima"
+410,A veces me pregunto si las cosas serían mejores sin mí.,"depresion,baja_autoestima"
+411,"Me esfuerzo pero nunca es suficiente, y eso me destruye por dentro.","depresion,baja_autoestima"
+412,"Me siento inferior todo el tiempo, incluso cuando nadie me critica.","depresion,baja_autoestima"
+413,No soy capaz de ver algo bueno en mí mismo.,"depresion,baja_autoestima"
+414,Siento que mi familia estaría mejor si yo no existiera.,"depresion,baja_autoestima"
+415,No tengo metas porque sé que no voy a lograr nada.,"depresion,baja_autoestima"
+416,"Nadie se fija en mí, y cuando lo hacen es para decirme que estoy mal.","depresion,baja_autoestima"
+417,"Me gustaría ser otra persona, cualquiera menos yo.","depresion,baja_autoestima"
+418,"Cada vez que me equivoco, escucho una voz dentro que me insulta.","depresion,baja_autoestima"
+419,"Aunque me digan cosas buenas, no las creo porque sé que no son verdad.","depresion,baja_autoestima"
+420,Me encierro en mi cuarto porque no quiero que nadie me vea como soy.,"depresion,baja_autoestima"
+421,"Cuando intento hablar de lo que siento, me siento ridículo.","depresion,baja_autoestima"
+422,"No tengo ilusiones, porque todo lo que deseo parece imposible para mí.","depresion,baja_autoestima"
+423,"No entiendo por qué estoy tan triste todo el tiempo, pero me lo merezco.","depresion,baja_autoestima"
+424,"Estoy cansado de fingir que soy fuerte, cuando en realidad no puedo con nada.","depresion,baja_autoestima"
+425,"Ya no espero nada de nadie, ni de mí mismo.","depresion,baja_autoestima"
+426,Siento que nunca seré suficiente para que alguien me quiera.,"depresion,baja_autoestima"
+427,"Mi vida es aburrida, vacía, y yo soy igual.","depresion,baja_autoestima"
+428,Solo quiero dormir para no pensar en lo mucho que me odio.,"depresion,baja_autoestima"
+429,prueba union,baja_autoestima
+430,prueba con etiqueta doble,"baja_autoestima, depresion"

@@ -106,6 +106,7 @@ def verificar_codigo(datos: CodigoRequest, db: Session):
     return {
         "mensaje": "Inicio de sesión exitoso",
         "username": usuario.username,
+        "nombre": usuario.nombre,
         "rol": usuario.rol,
         "id": usuario.id
     }
