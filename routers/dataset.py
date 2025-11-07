@@ -14,7 +14,7 @@ CSV_DIR = os.path.join(ROOT_DIR, "IA", "dataset")
 os.makedirs(CSV_DIR, exist_ok=True)
 
 # Archivo CSV dentro de la carpeta correcta
-DATASET_FILE = os.path.join(CSV_DIR, "dataset.csv")
+DATASET_FILE = os.path.join(CSV_DIR, "datos_historicos.csv")
 
 class DatasetEntry(BaseModel):
     texto_transcrito: str
@@ -56,5 +56,30 @@ async def add_dataset(entry: DatasetEntry):
             writer.writerow([new_id, texto_normalizado, ", ".join(etiquetas_normalizadas)])
 
         return {"message": "Entrada agregada correctamente", "id": new_id}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+@router.get("/dataset/search")
+async def search_dataset(query: str):
+    try:
+        if not os.path.exists(DATASET_FILE):
+            return {"results": []}
+
+        query_norm = normalize_text(query).lower()
+        results = []
+
+        with open(DATASET_FILE, mode="r", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                texto = row["texto_transcripcion"].lower()
+
+                if query_norm in texto:
+                    results.append({
+                        "id": row["id"],
+                        "texto_transcripcion": row["texto_transcripcion"],
+                        "etiqueta": row["etiqueta"]
+                    })
+
+        return {"results": results}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))

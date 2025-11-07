@@ -59,7 +59,6 @@ def crear_sesion(sesion: SesionCreate, db: Session):
 
     def contar_palabras(texto: str) -> int:
         return len(texto.strip().split())
-
     # Verificar que existe el paciente
     paciente = db.query(Paciente).filter(Paciente.id == sesion.id_paciente).first()
     if not paciente:
@@ -72,7 +71,6 @@ def crear_sesion(sesion: SesionCreate, db: Session):
             status_code=400,
             detail=f"El detalle debe contener al menos {MINIMO_PALABRAS} palabras para generar un diagnóstico válido."
         )
-
     try:
         # Intentar generar diagnóstico
         diagnostico = generar_diagnostico(detalle_limpio)
@@ -81,7 +79,7 @@ def crear_sesion(sesion: SesionCreate, db: Session):
         if diagnostico.startswith("ERROR:"):
             raise HTTPException(
                 status_code=500,
-                detail=f"Error en el sistema de diagnóstico: {diagnostico}"
+                detail=f"Error en l sistema de diagnóstico: {diagnostico}"
             )
 
         # Validar si el modelo respondió que la sesión no es válida

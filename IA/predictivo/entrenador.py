@@ -71,9 +71,9 @@ class ClasificadorSaludMental:
         )
 
         modelos = {
-            'LogisticRegression': LogisticRegression(max_iter=2000, class_weight='balanced'),
-            'RandomForest': RandomForestClassifier(n_estimators=200, class_weight='balanced'),
-            'GradientBoosting': GradientBoostingClassifier(n_estimators=100)
+           'LogisticRegression': LogisticRegression(max_iter=2000, class_weight='balanced'),
+#          'RandomForest': RandomForestClassifier(n_estimators=200, class_weight='balanced'),
+#          'GradientBoosting': GradientBoostingClassifier(n_estimators=100)
         }
 
         mejor_modelo = None
@@ -99,10 +99,10 @@ class ClasificadorSaludMental:
         y_pred = self.modelo.predict(X_test)
         if self.es_multietiqueta:
             print("Evaluación multi-etiqueta")
-            print(f"Accuracy: {accuracy_score(y_test, y_pred):.3f}")
-            print(f"F1-score (weighted): {f1_score(y_test, y_pred, average='weighted'):.3f}")
-            print(f"Precision: {precision_score(y_test, y_pred, average='weighted'):.3f}")
-            print(f"Recall: {recall_score(y_test, y_pred, average='weighted'):.3f}")
+            print(f"Accuracy: {accuracy_score(y_test, y_pred):.3f}") #porcentaje general de aciertos.
+            print(f"F1-score (weighted): {f1_score(y_test, y_pred, average='weighted'):.3f}") # una combinación de precision y recall (es útil cuando las clases no están balanceadas).
+            print(f"Precision: {precision_score(y_test, y_pred, average='weighted'):.3f}") # cuantos verdaderos positivos
+            print(f"Recall: {recall_score(y_test, y_pred, average='weighted'):.3f}") #de todas las veces que realmente era positivos, cuantas encontro el modelo
         else:
             print("Evaluación multi-clase")
             print(f"Accuracy: {accuracy_score(y_test, y_pred):.3f}")
